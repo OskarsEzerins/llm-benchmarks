@@ -1,0 +1,193 @@
+{
+  "implementation": "gemini_4_carbon_effort_medium_openrouter_11_2026",
+  "implementation_metadata": {
+    "variant_id": "auto::google/gemini-4-carbon::effort_medium",
+    "variant_key": "effort_medium",
+    "provider": "Google",
+    "family": "Gemini",
+    "base_model_id": "google/gemini-4-carbon",
+    "model_id": "google/gemini-4-carbon",
+    "base_model_name": "Gemini 4 Carbon",
+    "variant_label": "Thinking Medium",
+    "display_name": "Gemini 4 Carbon (Thinking Medium)",
+    "implementation_slug_prefix": "gemini_4_carbon_effort_medium",
+    "legacy_slug_prefixes": [
+      "gemini_4_carbon"
+    ],
+    "source_tag": "openrouter",
+    "params": {
+      "reasoning": {
+        "effort": "medium"
+      }
+    },
+    "request": {
+      "provider": "openrouter",
+      "params": {
+        "reasoning": {
+          "effort": "medium"
+        }
+      }
+    },
+    "normalized": {
+      "thinking_mode": "manual",
+      "reasoning_effort": "medium"
+    },
+    "param_summary": [
+      "Thinking: Manual",
+      "Effort: Medium"
+    ],
+    "configured_variant": false
+  },
+  "vending_machine": {
+    "results": [
+      {
+        "implementation": "gemini_4_carbon_effort_medium_openrouter_11_2026",
+        "timestamp": "2026-11-16T23:35:08+02:00",
+        "metrics": {
+          "rubocop_offenses": 4,
+          "tests_passed": 24,
+          "total_tests": 31,
+          "success_rate": 0.7741935483870968,
+          "primary_metric": 0.7741935483870968,
+          "success": true
+        }
+      }
+    ],
+    "generation_timing": {
+      "duration_seconds": 69.832,
+      "started_at": "2026-11-16T22:09:22+02:00",
+      "completed_at": "2026-11-16T22:10:32+02:00"
+    },
+    "aggregate": {
+      "run_count": 1,
+      "metrics": {
+        "rubocop_offenses": 4.0,
+        "tests_passed": 24.0,
+        "total_tests": 31.0,
+        "success_rate": 0.774194,
+        "primary_metric": 0.774194,
+        "success": 1.0
+      },
+      "rubocop_offenses": 4,
+      "score": 78.88,
+      "score_breakdown": {
+        "success_score": 77.42,
+        "quality_score": 92.0
+      }
+    }
+  },
+  "calendar": {
+    "results": [
+      {
+        "implementation": "gemini_4_carbon_effort_medium_openrouter_11_2026",
+        "timestamp": "2026-11-16T23:35:08+02:00",
+        "metrics": {
+          "rubocop_offenses": 8,
+          "tests_passed": 15,
+          "total_tests": 23,
+          "success_rate": 0.6521739130434783,
+          "primary_metric": 0.6521739130434783,
+          "success": true
+        }
+      }
+    ],
+    "generation_timing": {
+      "duration_seconds": 85.86,
+      "started_at": "2026-11-16T22:10:32+02:00",
+      "completed_at": "2026-11-16T22:11:58+02:00"
+    },
+    "aggregate": {
+      "run_count": 1,
+      "metrics": {
+        "rubocop_offenses": 8.0,
+        "tests_passed": 15.0,
+        "total_tests": 23.0,
+        "success_rate": 0.652174,
+        "primary_metric": 0.652174,
+        "success": 1.0
+      },
+      "rubocop_offenses": 8,
+      "score": 67.1,
+      "score_breakdown": {
+        "success_score": 65.22,
+        "quality_score": 84.0
+      }
+    }
+  },
+  "parking_garage": {
+    "results": [
+      {
+        "implementation": "gemini_4_carbon_effort_medium_openrouter_11_2026",
+        "timestamp": "2026-11-16T23:35:09+02:00",
+        "metrics": {
+          "rubocop_offenses": 36,
+          "tests_passed": 30,
+          "total_tests": 39,
+          "success_rate": 0.7692307692307693,
+          "primary_metric": 0.7692307692307693,
+          "success": true
+        }
+      }
+    ],
+    "generation_timing": {
+      "duration_seconds": 226.569,
+      "started_at": "2026-11-16T22:11:58+02:00",
+      "completed_at": "2026-11-16T22:15:44+02:00"
+    },
+    "aggregate": {
+      "run_count": 1,
+      "metrics": {
+        "rubocop_offenses": 36.0,
+        "tests_passed": 30.0,
+        "total_tests": 39.0,
+        "success_rate": 0.769231,
+        "primary_metric": 0.769231,
+        "success": 1.0
+      },
+      "rubocop_offenses": 36,
+      "score": 72.03,
+      "score_breakdown": {
+        "success_score": 76.92,
+        "quality_score": 28.0
+      }
+    }
+  },
+  "school_library": {
+    "results": [
+      {
+        "implementation": "gemini_4_carbon_effort_medium_openrouter_11_2026",
+        "timestamp": "2026-11-16T23:35:10+02:00",
+        "metrics": {
+          "rubocop_offenses": 4,
+          "tests_passed": 16,
+          "total_tests": 28,
+          "success_rate": 0.5714285714285714,
+          "primary_metric": 0.5714285714285714,
+          "success": true
+        }
+      }
+    ],
+    "generation_timing": {
+      "duration_seconds": 365.879,
+      "started_at": "2026-11-16T22:15:44+02:00",
+      "completed_at": "2026-11-16T22:21:50+02:00"
+    },
+    "aggregate": {
+      "run_count": 1,
+      "metrics": {
+        "rubocop_offenses": 4.0,
+        "tests_passed": 16.0,
+        "total_tests": 28.0,
+        "success_rate": 0.571429,
+        "primary_metric": 0.571429,
+        "success": 1.0
+      },
+      "rubocop_offenses": 4,
+      "score": 60.63,
+      "score_breakdown": {
+        "success_score": 57.14,
+        "quality_score": 92.0
+      }
+    }
+  }
+}

@@ -1,0 +1,193 @@
+{
+  "implementation": "gemini_4_argon_effort_high_openrouter_11_2026",
+  "implementation_metadata": {
+    "variant_id": "auto::google/gemini-4-argon::effort_high",
+    "variant_key": "effort_high",
+    "provider": "Google",
+    "family": "Gemini",
+    "base_model_id": "google/gemini-4-argon",
+    "model_id": "google/gemini-4-argon",
+    "base_model_name": "Gemini 4 Argon",
+    "variant_label": "Thinking High",
+    "display_name": "Gemini 4 Argon (Thinking High)",
+    "implementation_slug_prefix": "gemini_4_argon_effort_high",
+    "legacy_slug_prefixes": [
+      "gemini_4_argon"
+    ],
+    "source_tag": "openrouter",
+    "params": {
+      "reasoning": {
+        "effort": "high"
+      }
+    },
+    "request": {
+      "provider": "openrouter",
+      "params": {
+        "reasoning": {
+          "effort": "high"
+        }
+      }
+    },
+    "normalized": {
+      "thinking_mode": "manual",
+      "reasoning_effort": "high"
+    },
+    "param_summary": [
+      "Thinking: Manual",
+      "Effort: High"
+    ],
+    "configured_variant": false
+  },
+  "vending_machine": {
+    "results": [
+      {
+        "implementation": "gemini_4_argon_effort_high_openrouter_11_2026",
+        "timestamp": "2026-11-16T23:35:08+02:00",
+        "metrics": {
+          "rubocop_offenses": 8,
+          "tests_passed": 24,
+          "total_tests": 31,
+          "success_rate": 0.7741935483870968,
+          "primary_metric": 0.7741935483870968,
+          "success": true
+        }
+      }
+    ],
+    "generation_timing": {
+      "duration_seconds": 81.852,
+      "started_at": "2026-11-16T21:49:21+02:00",
+      "completed_at": "2026-11-16T21:50:43+02:00"
+    },
+    "aggregate": {
+      "run_count": 1,
+      "metrics": {
+        "rubocop_offenses": 8.0,
+        "tests_passed": 24.0,
+        "total_tests": 31.0,
+        "success_rate": 0.774194,
+        "primary_metric": 0.774194,
+        "success": 1.0
+      },
+      "rubocop_offenses": 8,
+      "score": 78.08,
+      "score_breakdown": {
+        "success_score": 77.42,
+        "quality_score": 84.0
+      }
+    }
+  },
+  "calendar": {
+    "results": [
+      {
+        "implementation": "gemini_4_argon_effort_high_openrouter_11_2026",
+        "timestamp": "2026-11-16T23:35:08+02:00",
+        "metrics": {
+          "rubocop_offenses": 12,
+          "tests_passed": 15,
+          "total_tests": 23,
+          "success_rate": 0.6521739130434783,
+          "primary_metric": 0.6521739130434783,
+          "success": true
+        }
+      }
+    ],
+    "generation_timing": {
+      "duration_seconds": 277.93,
+      "started_at": "2026-11-16T21:50:43+02:00",
+      "completed_at": "2026-11-16T21:55:21+02:00"
+    },
+    "aggregate": {
+      "run_count": 1,
+      "metrics": {
+        "rubocop_offenses": 12.0,
+        "tests_passed": 15.0,
+        "total_tests": 23.0,
+        "success_rate": 0.652174,
+        "primary_metric": 0.652174,
+        "success": 1.0
+      },
+      "rubocop_offenses": 12,
+      "score": 66.3,
+      "score_breakdown": {
+        "success_score": 65.22,
+        "quality_score": 76.0
+      }
+    }
+  },
+  "parking_garage": {
+    "results": [
+      {
+        "implementation": "gemini_4_argon_effort_high_openrouter_11_2026",
+        "timestamp": "2026-11-16T23:35:09+02:00",
+        "metrics": {
+          "rubocop_offenses": 32,
+          "tests_passed": 33,
+          "total_tests": 39,
+          "success_rate": 0.8461538461538461,
+          "primary_metric": 0.8461538461538461,
+          "success": true
+        }
+      }
+    ],
+    "generation_timing": {
+      "duration_seconds": 377.868,
+      "started_at": "2026-11-16T21:55:21+02:00",
+      "completed_at": "2026-11-16T22:01:39+02:00"
+    },
+    "aggregate": {
+      "run_count": 1,
+      "metrics": {
+        "rubocop_offenses": 32.0,
+        "tests_passed": 33.0,
+        "total_tests": 39.0,
+        "success_rate": 0.846154,
+        "primary_metric": 0.846154,
+        "success": 1.0
+      },
+      "rubocop_offenses": 32,
+      "score": 79.76,
+      "score_breakdown": {
+        "success_score": 84.62,
+        "quality_score": 36.0
+      }
+    }
+  },
+  "school_library": {
+    "results": [
+      {
+        "implementation": "gemini_4_argon_effort_high_openrouter_11_2026",
+        "timestamp": "2026-11-16T23:35:09+02:00",
+        "metrics": {
+          "rubocop_offenses": 1,
+          "tests_passed": 22,
+          "total_tests": 28,
+          "success_rate": 0.7857142857142857,
+          "primary_metric": 0.7857142857142857,
+          "success": true
+        }
+      }
+    ],
+    "generation_timing": {
+      "duration_seconds": 373.245,
+      "started_at": "2026-11-16T22:01:39+02:00",
+      "completed_at": "2026-11-16T22:07:52+02:00"
+    },
+    "aggregate": {
+      "run_count": 1,
+      "metrics": {
+        "rubocop_offenses": 1.0,
+        "tests_passed": 22.0,
+        "total_tests": 28.0,
+        "success_rate": 0.785714,
+        "primary_metric": 0.785714,
+        "success": 1.0
+      },
+      "rubocop_offenses": 1,
+      "score": 80.51,
+      "score_breakdown": {
+        "success_score": 78.57,
+        "quality_score": 98.0
+      }
+    }
+  }
+}
