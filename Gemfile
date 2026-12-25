@@ -1,6 +1,7 @@
 source 'https://rubygems.org'
 
 gem 'benchmark'
+gem 'bigdecimal'
 gem 'dotenv'
 gem 'minitest'
 gem 'pry'
