@@ -1,0 +1,193 @@
+{
+  "implementation": "muse_glimmer_1_5_effort_medium_openrouter_12_2026",
+  "implementation_metadata": {
+    "variant_id": "auto::meta/muse-glimmer-1.5::effort_medium",
+    "variant_key": "effort_medium",
+    "provider": "Meta",
+    "family": "Meta",
+    "base_model_id": "meta/muse-glimmer-1.5",
+    "model_id": "meta/muse-glimmer-1.5",
+    "base_model_name": "Muse Glimmer 1.5",
+    "variant_label": "Thinking Medium",
+    "display_name": "Muse Glimmer 1.5 (Thinking Medium)",
+    "implementation_slug_prefix": "muse_glimmer_1_5_effort_medium",
+    "legacy_slug_prefixes": [
+      "muse_glimmer_1_5"
+    ],
+    "source_tag": "openrouter",
+    "params": {
+      "reasoning": {
+        "effort": "medium"
+      }
+    },
+    "request": {
+      "provider": "openrouter",
+      "params": {
+        "reasoning": {
+          "effort": "medium"
+        }
+      }
+    },
+    "normalized": {
+      "thinking_mode": "manual",
+      "reasoning_effort": "medium"
+    },
+    "param_summary": [
+      "Thinking: Manual",
+      "Effort: Medium"
+    ],
+    "configured_variant": false
+  },
+  "vending_machine": {
+    "results": [
+      {
+        "implementation": "muse_glimmer_1_5_effort_medium_openrouter_12_2026",
+        "timestamp": "2026-12-25T10:12:38+02:00",
+        "metrics": {
+          "rubocop_offenses": 17,
+          "tests_passed": 24,
+          "total_tests": 31,
+          "success_rate": 0.7741935483870968,
+          "primary_metric": 0.7741935483870968,
+          "success": true
+        }
+      }
+    ],
+    "generation_timing": {
+      "duration_seconds": 1.816,
+      "started_at": "2026-12-25T10:12:20+02:00",
+      "completed_at": "2026-12-25T10:12:22+02:00"
+    },
+    "aggregate": {
+      "run_count": 1,
+      "metrics": {
+        "rubocop_offenses": 17.0,
+        "tests_passed": 24.0,
+        "total_tests": 31.0,
+        "success_rate": 0.774194,
+        "primary_metric": 0.774194,
+        "success": 1.0
+      },
+      "rubocop_offenses": 17,
+      "score": 76.28,
+      "score_breakdown": {
+        "success_score": 77.42,
+        "quality_score": 66.0
+      }
+    }
+  },
+  "calendar": {
+    "results": [
+      {
+        "implementation": "muse_glimmer_1_5_effort_medium_openrouter_12_2026",
+        "timestamp": "2026-12-25T10:12:38+02:00",
+        "metrics": {
+          "rubocop_offenses": 25,
+          "tests_passed": 19,
+          "total_tests": 23,
+          "success_rate": 0.8260869565217391,
+          "primary_metric": 0.8260869565217391,
+          "success": true
+        }
+      }
+    ],
+    "generation_timing": {
+      "duration_seconds": 3.011,
+      "started_at": "2026-12-25T10:12:22+02:00",
+      "completed_at": "2026-12-25T10:12:25+02:00"
+    },
+    "aggregate": {
+      "run_count": 1,
+      "metrics": {
+        "rubocop_offenses": 25.0,
+        "tests_passed": 19.0,
+        "total_tests": 23.0,
+        "success_rate": 0.826087,
+        "primary_metric": 0.826087,
+        "success": 1.0
+      },
+      "rubocop_offenses": 25,
+      "score": 79.35,
+      "score_breakdown": {
+        "success_score": 82.61,
+        "quality_score": 50.0
+      }
+    }
+  },
+  "parking_garage": {
+    "results": [
+      {
+        "implementation": "muse_glimmer_1_5_effort_medium_openrouter_12_2026",
+        "timestamp": "2026-12-25T10:12:38+02:00",
+        "metrics": {
+          "rubocop_offenses": 13,
+          "tests_passed": 23,
+          "total_tests": 39,
+          "success_rate": 0.5897435897435898,
+          "primary_metric": 0.5897435897435898,
+          "success": true
+        }
+      }
+    ],
+    "generation_timing": {
+      "duration_seconds": 4.958,
+      "started_at": "2026-12-25T10:12:25+02:00",
+      "completed_at": "2026-12-25T10:12:30+02:00"
+    },
+    "aggregate": {
+      "run_count": 1,
+      "metrics": {
+        "rubocop_offenses": 13.0,
+        "tests_passed": 23.0,
+        "total_tests": 39.0,
+        "success_rate": 0.589744,
+        "primary_metric": 0.589744,
+        "success": 1.0
+      },
+      "rubocop_offenses": 13,
+      "score": 60.47,
+      "score_breakdown": {
+        "success_score": 58.97,
+        "quality_score": 74.0
+      }
+    }
+  },
+  "school_library": {
+    "results": [
+      {
+        "implementation": "muse_glimmer_1_5_effort_medium_openrouter_12_2026",
+        "timestamp": "2026-12-25T10:12:38+02:00",
+        "metrics": {
+          "rubocop_offenses": 10,
+          "tests_passed": 20,
+          "total_tests": 28,
+          "success_rate": 0.7142857142857143,
+          "primary_metric": 0.7142857142857143,
+          "success": true
+        }
+      }
+    ],
+    "generation_timing": {
+      "duration_seconds": 7.329,
+      "started_at": "2026-12-25T10:12:30+02:00",
+      "completed_at": "2026-12-25T10:12:38+02:00"
+    },
+    "aggregate": {
+      "run_count": 1,
+      "metrics": {
+        "rubocop_offenses": 10.0,
+        "tests_passed": 20.0,
+        "total_tests": 28.0,
+        "success_rate": 0.714286,
+        "primary_metric": 0.714286,
+        "success": 1.0
+      },
+      "rubocop_offenses": 10,
+      "score": 72.29,
+      "score_breakdown": {
+        "success_score": 71.43,
+        "quality_score": 80.0
+      }
+    }
+  }
+}

@@ -1,0 +1,193 @@
+{
+  "implementation": "openai_6_3_astra_effort_medium_openrouter_12_2026",
+  "implementation_metadata": {
+    "variant_id": "auto::openai/gpt-6.3-astra::effort_medium",
+    "variant_key": "effort_medium",
+    "provider": "OpenAI",
+    "family": "OpenAI",
+    "base_model_id": "openai/gpt-6.3-astra",
+    "model_id": "openai/gpt-6.3-astra",
+    "base_model_name": "GPT-6.3 Astra",
+    "variant_label": "Thinking Medium",
+    "display_name": "GPT-6.3 Astra (Thinking Medium)",
+    "implementation_slug_prefix": "openai_6_3_astra_effort_medium",
+    "legacy_slug_prefixes": [
+      "openai_6_3_astra"
+    ],
+    "source_tag": "openrouter",
+    "params": {
+      "reasoning": {
+        "effort": "medium"
+      }
+    },
+    "request": {
+      "provider": "openrouter",
+      "params": {
+        "reasoning": {
+          "effort": "medium"
+        }
+      }
+    },
+    "normalized": {
+      "thinking_mode": "manual",
+      "reasoning_effort": "medium"
+    },
+    "param_summary": [
+      "Thinking: Manual",
+      "Effort: Medium"
+    ],
+    "configured_variant": false
+  },
+  "vending_machine": {
+    "results": [
+      {
+        "implementation": "openai_6_3_astra_effort_medium_openrouter_12_2026",
+        "timestamp": "2026-12-25T10:12:30+02:00",
+        "metrics": {
+          "rubocop_offenses": 6,
+          "tests_passed": 24,
+          "total_tests": 31,
+          "success_rate": 0.7741935483870968,
+          "primary_metric": 0.7741935483870968,
+          "success": true
+        }
+      }
+    ],
+    "generation_timing": {
+      "duration_seconds": 7.51,
+      "started_at": "2026-12-25T10:11:23+02:00",
+      "completed_at": "2026-12-25T10:11:30+02:00"
+    },
+    "aggregate": {
+      "run_count": 1,
+      "metrics": {
+        "rubocop_offenses": 6.0,
+        "tests_passed": 24.0,
+        "total_tests": 31.0,
+        "success_rate": 0.774194,
+        "primary_metric": 0.774194,
+        "success": 1.0
+      },
+      "rubocop_offenses": 6,
+      "score": 78.48,
+      "score_breakdown": {
+        "success_score": 77.42,
+        "quality_score": 88.0
+      }
+    }
+  },
+  "calendar": {
+    "results": [
+      {
+        "implementation": "openai_6_3_astra_effort_medium_openrouter_12_2026",
+        "timestamp": "2026-12-25T10:12:30+02:00",
+        "metrics": {
+          "rubocop_offenses": 6,
+          "tests_passed": 15,
+          "total_tests": 23,
+          "success_rate": 0.6521739130434783,
+          "primary_metric": 0.6521739130434783,
+          "success": true
+        }
+      }
+    ],
+    "generation_timing": {
+      "duration_seconds": 8.052,
+      "started_at": "2026-12-25T10:11:30+02:00",
+      "completed_at": "2026-12-25T10:11:38+02:00"
+    },
+    "aggregate": {
+      "run_count": 1,
+      "metrics": {
+        "rubocop_offenses": 6.0,
+        "tests_passed": 15.0,
+        "total_tests": 23.0,
+        "success_rate": 0.652174,
+        "primary_metric": 0.652174,
+        "success": 1.0
+      },
+      "rubocop_offenses": 6,
+      "score": 67.5,
+      "score_breakdown": {
+        "success_score": 65.22,
+        "quality_score": 88.0
+      }
+    }
+  },
+  "parking_garage": {
+    "results": [
+      {
+        "implementation": "openai_6_3_astra_effort_medium_openrouter_12_2026",
+        "timestamp": "2026-12-25T10:12:30+02:00",
+        "metrics": {
+          "rubocop_offenses": 23,
+          "tests_passed": 29,
+          "total_tests": 39,
+          "success_rate": 0.7435897435897436,
+          "primary_metric": 0.7435897435897436,
+          "success": true
+        }
+      }
+    ],
+    "generation_timing": {
+      "duration_seconds": 26.881,
+      "started_at": "2026-12-25T10:11:38+02:00",
+      "completed_at": "2026-12-25T10:12:05+02:00"
+    },
+    "aggregate": {
+      "run_count": 1,
+      "metrics": {
+        "rubocop_offenses": 23.0,
+        "tests_passed": 29.0,
+        "total_tests": 39.0,
+        "success_rate": 0.74359,
+        "primary_metric": 0.74359,
+        "success": 1.0
+      },
+      "rubocop_offenses": 23,
+      "score": 72.32,
+      "score_breakdown": {
+        "success_score": 74.36,
+        "quality_score": 54.0
+      }
+    }
+  },
+  "school_library": {
+    "results": [
+      {
+        "implementation": "openai_6_3_astra_effort_medium_openrouter_12_2026",
+        "timestamp": "2026-12-25T10:12:30+02:00",
+        "metrics": {
+          "rubocop_offenses": 9,
+          "tests_passed": 15,
+          "total_tests": 28,
+          "success_rate": 0.5357142857142857,
+          "primary_metric": 0.5357142857142857,
+          "success": true
+        }
+      }
+    ],
+    "generation_timing": {
+      "duration_seconds": 24.54,
+      "started_at": "2026-12-25T10:12:05+02:00",
+      "completed_at": "2026-12-25T10:12:30+02:00"
+    },
+    "aggregate": {
+      "run_count": 1,
+      "metrics": {
+        "rubocop_offenses": 9.0,
+        "tests_passed": 15.0,
+        "total_tests": 28.0,
+        "success_rate": 0.535714,
+        "primary_metric": 0.535714,
+        "success": 1.0
+      },
+      "rubocop_offenses": 9,
+      "score": 56.41,
+      "score_breakdown": {
+        "success_score": 53.57,
+        "quality_score": 82.0
+      }
+    }
+  }
+}

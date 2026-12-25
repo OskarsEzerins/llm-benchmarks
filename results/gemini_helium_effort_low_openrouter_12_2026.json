@@ -1,0 +1,193 @@
+{
+  "implementation": "gemini_helium_effort_low_openrouter_12_2026",
+  "implementation_metadata": {
+    "variant_id": "auto::google/gemini-helium::effort_low",
+    "variant_key": "effort_low",
+    "provider": "Google",
+    "family": "Gemini",
+    "base_model_id": "google/gemini-helium",
+    "model_id": "google/gemini-helium",
+    "base_model_name": "Gemini Helium",
+    "variant_label": "Thinking Low",
+    "display_name": "Gemini Helium (Thinking Low)",
+    "implementation_slug_prefix": "gemini_helium_effort_low",
+    "legacy_slug_prefixes": [
+      "gemini_helium"
+    ],
+    "source_tag": "openrouter",
+    "params": {
+      "reasoning": {
+        "effort": "low"
+      }
+    },
+    "request": {
+      "provider": "openrouter",
+      "params": {
+        "reasoning": {
+          "effort": "low"
+        }
+      }
+    },
+    "normalized": {
+      "thinking_mode": "manual",
+      "reasoning_effort": "low"
+    },
+    "param_summary": [
+      "Thinking: Manual",
+      "Effort: Low"
+    ],
+    "configured_variant": false
+  },
+  "vending_machine": {
+    "results": [
+      {
+        "implementation": "gemini_helium_effort_low_openrouter_12_2026",
+        "timestamp": "2026-12-25T10:15:32+02:00",
+        "metrics": {
+          "rubocop_offenses": 4,
+          "tests_passed": 24,
+          "total_tests": 31,
+          "success_rate": 0.7741935483870968,
+          "primary_metric": 0.7741935483870968,
+          "success": true
+        }
+      }
+    ],
+    "generation_timing": {
+      "duration_seconds": 6.457,
+      "started_at": "2026-12-25T10:14:33+02:00",
+      "completed_at": "2026-12-25T10:14:39+02:00"
+    },
+    "aggregate": {
+      "run_count": 1,
+      "metrics": {
+        "rubocop_offenses": 4.0,
+        "tests_passed": 24.0,
+        "total_tests": 31.0,
+        "success_rate": 0.774194,
+        "primary_metric": 0.774194,
+        "success": 1.0
+      },
+      "rubocop_offenses": 4,
+      "score": 78.88,
+      "score_breakdown": {
+        "success_score": 77.42,
+        "quality_score": 92.0
+      }
+    }
+  },
+  "calendar": {
+    "results": [
+      {
+        "implementation": "gemini_helium_effort_low_openrouter_12_2026",
+        "timestamp": "2026-12-25T10:15:32+02:00",
+        "metrics": {
+          "rubocop_offenses": 9,
+          "tests_passed": 18,
+          "total_tests": 23,
+          "success_rate": 0.782608695652174,
+          "primary_metric": 0.782608695652174,
+          "success": true
+        }
+      }
+    ],
+    "generation_timing": {
+      "duration_seconds": 12.63,
+      "started_at": "2026-12-25T10:14:39+02:00",
+      "completed_at": "2026-12-25T10:14:52+02:00"
+    },
+    "aggregate": {
+      "run_count": 1,
+      "metrics": {
+        "rubocop_offenses": 9.0,
+        "tests_passed": 18.0,
+        "total_tests": 23.0,
+        "success_rate": 0.782609,
+        "primary_metric": 0.782609,
+        "success": 1.0
+      },
+      "rubocop_offenses": 9,
+      "score": 78.63,
+      "score_breakdown": {
+        "success_score": 78.26,
+        "quality_score": 82.0
+      }
+    }
+  },
+  "parking_garage": {
+    "results": [
+      {
+        "implementation": "gemini_helium_effort_low_openrouter_12_2026",
+        "timestamp": "2026-12-25T10:15:32+02:00",
+        "metrics": {
+          "rubocop_offenses": 28,
+          "tests_passed": 28,
+          "total_tests": 39,
+          "success_rate": 0.717948717948718,
+          "primary_metric": 0.717948717948718,
+          "success": true
+        }
+      }
+    ],
+    "generation_timing": {
+      "duration_seconds": 22.719,
+      "started_at": "2026-12-25T10:14:52+02:00",
+      "completed_at": "2026-12-25T10:15:15+02:00"
+    },
+    "aggregate": {
+      "run_count": 1,
+      "metrics": {
+        "rubocop_offenses": 28.0,
+        "tests_passed": 28.0,
+        "total_tests": 39.0,
+        "success_rate": 0.717949,
+        "primary_metric": 0.717949,
+        "success": 1.0
+      },
+      "rubocop_offenses": 28,
+      "score": 69.01,
+      "score_breakdown": {
+        "success_score": 71.79,
+        "quality_score": 44.0
+      }
+    }
+  },
+  "school_library": {
+    "results": [
+      {
+        "implementation": "gemini_helium_effort_low_openrouter_12_2026",
+        "timestamp": "2026-12-25T10:15:32+02:00",
+        "metrics": {
+          "rubocop_offenses": 4,
+          "tests_passed": 15,
+          "total_tests": 28,
+          "success_rate": 0.5357142857142857,
+          "primary_metric": 0.5357142857142857,
+          "success": true
+        }
+      }
+    ],
+    "generation_timing": {
+      "duration_seconds": 17.718,
+      "started_at": "2026-12-25T10:15:15+02:00",
+      "completed_at": "2026-12-25T10:15:32+02:00"
+    },
+    "aggregate": {
+      "run_count": 1,
+      "metrics": {
+        "rubocop_offenses": 4.0,
+        "tests_passed": 15.0,
+        "total_tests": 28.0,
+        "success_rate": 0.535714,
+        "primary_metric": 0.535714,
+        "success": 1.0
+      },
+      "rubocop_offenses": 4,
+      "score": 57.41,
+      "score_breakdown": {
+        "success_score": 53.57,
+        "quality_score": 92.0
+      }
+    }
+  }
+}

@@ -1,0 +1,193 @@
+{
+  "implementation": "muse_ember_1_1_effort_high_openrouter_12_2026",
+  "implementation_metadata": {
+    "variant_id": "auto::meta/muse-ember-1.1::effort_high",
+    "variant_key": "effort_high",
+    "provider": "Meta",
+    "family": "Meta",
+    "base_model_id": "meta/muse-ember-1.1",
+    "model_id": "meta/muse-ember-1.1",
+    "base_model_name": "Muse Ember 1.1",
+    "variant_label": "Thinking High",
+    "display_name": "Muse Ember 1.1 (Thinking High)",
+    "implementation_slug_prefix": "muse_ember_1_1_effort_high",
+    "legacy_slug_prefixes": [
+      "muse_ember_1_1"
+    ],
+    "source_tag": "openrouter",
+    "params": {
+      "reasoning": {
+        "effort": "high"
+      }
+    },
+    "request": {
+      "provider": "openrouter",
+      "params": {
+        "reasoning": {
+          "effort": "high"
+        }
+      }
+    },
+    "normalized": {
+      "thinking_mode": "manual",
+      "reasoning_effort": "high"
+    },
+    "param_summary": [
+      "Thinking: Manual",
+      "Effort: High"
+    ],
+    "configured_variant": false
+  },
+  "vending_machine": {
+    "results": [
+      {
+        "implementation": "muse_ember_1_1_effort_high_openrouter_12_2026",
+        "timestamp": "2026-12-25T10:11:20+02:00",
+        "metrics": {
+          "rubocop_offenses": 20,
+          "tests_passed": 24,
+          "total_tests": 31,
+          "success_rate": 0.7741935483870968,
+          "primary_metric": 0.7741935483870968,
+          "success": true
+        }
+      }
+    ],
+    "generation_timing": {
+      "duration_seconds": 9.693,
+      "started_at": "2026-12-25T10:09:05+02:00",
+      "completed_at": "2026-12-25T10:09:15+02:00"
+    },
+    "aggregate": {
+      "run_count": 1,
+      "metrics": {
+        "rubocop_offenses": 20.0,
+        "tests_passed": 24.0,
+        "total_tests": 31.0,
+        "success_rate": 0.774194,
+        "primary_metric": 0.774194,
+        "success": 1.0
+      },
+      "rubocop_offenses": 20,
+      "score": 75.68,
+      "score_breakdown": {
+        "success_score": 77.42,
+        "quality_score": 60.0
+      }
+    }
+  },
+  "calendar": {
+    "results": [
+      {
+        "implementation": "muse_ember_1_1_effort_high_openrouter_12_2026",
+        "timestamp": "2026-12-25T10:11:20+02:00",
+        "metrics": {
+          "rubocop_offenses": 23,
+          "tests_passed": 15,
+          "total_tests": 23,
+          "success_rate": 0.6521739130434783,
+          "primary_metric": 0.6521739130434783,
+          "success": true
+        }
+      }
+    ],
+    "generation_timing": {
+      "duration_seconds": 16.4,
+      "started_at": "2026-12-25T10:09:15+02:00",
+      "completed_at": "2026-12-25T10:09:31+02:00"
+    },
+    "aggregate": {
+      "run_count": 1,
+      "metrics": {
+        "rubocop_offenses": 23.0,
+        "tests_passed": 15.0,
+        "total_tests": 23.0,
+        "success_rate": 0.652174,
+        "primary_metric": 0.652174,
+        "success": 1.0
+      },
+      "rubocop_offenses": 23,
+      "score": 64.1,
+      "score_breakdown": {
+        "success_score": 65.22,
+        "quality_score": 54.0
+      }
+    }
+  },
+  "parking_garage": {
+    "results": [
+      {
+        "implementation": "muse_ember_1_1_effort_high_openrouter_12_2026",
+        "timestamp": "2026-12-25T10:11:21+02:00",
+        "metrics": {
+          "rubocop_offenses": 82,
+          "tests_passed": 33,
+          "total_tests": 39,
+          "success_rate": 0.8461538461538461,
+          "primary_metric": 0.8461538461538461,
+          "success": true
+        }
+      }
+    ],
+    "generation_timing": {
+      "duration_seconds": 52.645,
+      "started_at": "2026-12-25T10:09:31+02:00",
+      "completed_at": "2026-12-25T10:10:24+02:00"
+    },
+    "aggregate": {
+      "run_count": 1,
+      "metrics": {
+        "rubocop_offenses": 82.0,
+        "tests_passed": 33.0,
+        "total_tests": 39.0,
+        "success_rate": 0.846154,
+        "primary_metric": 0.846154,
+        "success": 1.0
+      },
+      "rubocop_offenses": 82,
+      "score": 76.16,
+      "score_breakdown": {
+        "success_score": 84.62,
+        "quality_score": 0
+      }
+    }
+  },
+  "school_library": {
+    "results": [
+      {
+        "implementation": "muse_ember_1_1_effort_high_openrouter_12_2026",
+        "timestamp": "2026-12-25T10:11:21+02:00",
+        "metrics": {
+          "rubocop_offenses": 30,
+          "tests_passed": 22,
+          "total_tests": 28,
+          "success_rate": 0.7857142857142857,
+          "primary_metric": 0.7857142857142857,
+          "success": true
+        }
+      }
+    ],
+    "generation_timing": {
+      "duration_seconds": 56.497,
+      "started_at": "2026-12-25T10:10:24+02:00",
+      "completed_at": "2026-12-25T10:11:20+02:00"
+    },
+    "aggregate": {
+      "run_count": 1,
+      "metrics": {
+        "rubocop_offenses": 30.0,
+        "tests_passed": 22.0,
+        "total_tests": 28.0,
+        "success_rate": 0.785714,
+        "primary_metric": 0.785714,
+        "success": 1.0
+      },
+      "rubocop_offenses": 30,
+      "score": 74.71,
+      "score_breakdown": {
+        "success_score": 78.57,
+        "quality_score": 40.0
+      }
+    }
+  }
+}

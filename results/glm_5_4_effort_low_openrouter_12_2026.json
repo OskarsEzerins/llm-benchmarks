@@ -1,0 +1,193 @@
+{
+  "implementation": "glm_5_4_effort_low_openrouter_12_2026",
+  "implementation_metadata": {
+    "variant_id": "auto::z-ai/glm-5.4::effort_low",
+    "variant_key": "effort_low",
+    "provider": "Z Ai",
+    "family": "Z Ai",
+    "base_model_id": "z-ai/glm-5.4",
+    "model_id": "z-ai/glm-5.4",
+    "base_model_name": "GLM 5.4",
+    "variant_label": "Thinking Low",
+    "display_name": "GLM 5.4 (Thinking Low)",
+    "implementation_slug_prefix": "glm_5_4_effort_low",
+    "legacy_slug_prefixes": [
+      "glm_5_4"
+    ],
+    "source_tag": "openrouter",
+    "params": {
+      "reasoning": {
+        "effort": "low"
+      }
+    },
+    "request": {
+      "provider": "openrouter",
+      "params": {
+        "reasoning": {
+          "effort": "low"
+        }
+      }
+    },
+    "normalized": {
+      "thinking_mode": "manual",
+      "reasoning_effort": "low"
+    },
+    "param_summary": [
+      "Thinking: Manual",
+      "Effort: Low"
+    ],
+    "configured_variant": false
+  },
+  "vending_machine": {
+    "results": [
+      {
+        "implementation": "glm_5_4_effort_low_openrouter_12_2026",
+        "timestamp": "2026-12-25T10:13:43+02:00",
+        "metrics": {
+          "rubocop_offenses": 12,
+          "tests_passed": 24,
+          "total_tests": 31,
+          "success_rate": 0.7741935483870968,
+          "primary_metric": 0.7741935483870968,
+          "success": true
+        }
+      }
+    ],
+    "generation_timing": {
+      "duration_seconds": 1.95,
+      "started_at": "2026-12-25T10:12:58+02:00",
+      "completed_at": "2026-12-25T10:13:00+02:00"
+    },
+    "aggregate": {
+      "run_count": 1,
+      "metrics": {
+        "rubocop_offenses": 12.0,
+        "tests_passed": 24.0,
+        "total_tests": 31.0,
+        "success_rate": 0.774194,
+        "primary_metric": 0.774194,
+        "success": 1.0
+      },
+      "rubocop_offenses": 12,
+      "score": 77.28,
+      "score_breakdown": {
+        "success_score": 77.42,
+        "quality_score": 76.0
+      }
+    }
+  },
+  "calendar": {
+    "results": [
+      {
+        "implementation": "glm_5_4_effort_low_openrouter_12_2026",
+        "timestamp": "2026-12-25T10:13:43+02:00",
+        "metrics": {
+          "rubocop_offenses": 16,
+          "tests_passed": 20,
+          "total_tests": 23,
+          "success_rate": 0.8695652173913043,
+          "primary_metric": 0.8695652173913043,
+          "success": true
+        }
+      }
+    ],
+    "generation_timing": {
+      "duration_seconds": 5.863,
+      "started_at": "2026-12-25T10:13:00+02:00",
+      "completed_at": "2026-12-25T10:13:06+02:00"
+    },
+    "aggregate": {
+      "run_count": 1,
+      "metrics": {
+        "rubocop_offenses": 16.0,
+        "tests_passed": 20.0,
+        "total_tests": 23.0,
+        "success_rate": 0.869565,
+        "primary_metric": 0.869565,
+        "success": 1.0
+      },
+      "rubocop_offenses": 16,
+      "score": 85.06,
+      "score_breakdown": {
+        "success_score": 86.96,
+        "quality_score": 68.0
+      }
+    }
+  },
+  "parking_garage": {
+    "results": [
+      {
+        "implementation": "glm_5_4_effort_low_openrouter_12_2026",
+        "timestamp": "2026-12-25T10:13:43+02:00",
+        "metrics": {
+          "rubocop_offenses": 43,
+          "tests_passed": 27,
+          "total_tests": 39,
+          "success_rate": 0.6923076923076923,
+          "primary_metric": 0.6923076923076923,
+          "success": true
+        }
+      }
+    ],
+    "generation_timing": {
+      "duration_seconds": 30.513,
+      "started_at": "2026-12-25T10:13:06+02:00",
+      "completed_at": "2026-12-25T10:13:37+02:00"
+    },
+    "aggregate": {
+      "run_count": 1,
+      "metrics": {
+        "rubocop_offenses": 43.0,
+        "tests_passed": 27.0,
+        "total_tests": 39.0,
+        "success_rate": 0.692308,
+        "primary_metric": 0.692308,
+        "success": 1.0
+      },
+      "rubocop_offenses": 43,
+      "score": 63.71,
+      "score_breakdown": {
+        "success_score": 69.23,
+        "quality_score": 14.0
+      }
+    }
+  },
+  "school_library": {
+    "results": [
+      {
+        "implementation": "glm_5_4_effort_low_openrouter_12_2026",
+        "timestamp": "2026-12-25T10:13:43+02:00",
+        "metrics": {
+          "rubocop_offenses": 6,
+          "tests_passed": 15,
+          "total_tests": 28,
+          "success_rate": 0.5357142857142857,
+          "primary_metric": 0.5357142857142857,
+          "success": true
+        }
+      }
+    ],
+    "generation_timing": {
+      "duration_seconds": 5.715,
+      "started_at": "2026-12-25T10:13:37+02:00",
+      "completed_at": "2026-12-25T10:13:43+02:00"
+    },
+    "aggregate": {
+      "run_count": 1,
+      "metrics": {
+        "rubocop_offenses": 6.0,
+        "tests_passed": 15.0,
+        "total_tests": 28.0,
+        "success_rate": 0.535714,
+        "primary_metric": 0.535714,
+        "success": 1.0
+      },
+      "rubocop_offenses": 6,
+      "score": 57.01,
+      "score_breakdown": {
+        "success_score": 53.57,
+        "quality_score": 88.0
+      }
+    }
+  }
+}

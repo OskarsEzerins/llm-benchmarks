@@ -1,0 +1,163 @@
+{
+  "implementation": "hy4_1_flash_effort_high_openrouter_12_2026",
+  "implementation_metadata": {
+    "variant_id": "auto::tencent/hy4.1-flash::effort_high",
+    "variant_key": "effort_high",
+    "provider": "Tencent",
+    "family": "Tencent",
+    "base_model_id": "tencent/hy4.1-flash",
+    "model_id": "tencent/hy4.1-flash",
+    "base_model_name": "Hy4.1 flash",
+    "variant_label": "Thinking High",
+    "display_name": "Hy4.1 flash (Thinking High)",
+    "implementation_slug_prefix": "hy4_1_flash_effort_high",
+    "legacy_slug_prefixes": [
+      "hy4_1_flash"
+    ],
+    "source_tag": "openrouter",
+    "params": {
+      "reasoning": {
+        "effort": "high"
+      }
+    },
+    "request": {
+      "provider": "openrouter",
+      "params": {
+        "reasoning": {
+          "effort": "high"
+        }
+      }
+    },
+    "normalized": {
+      "thinking_mode": "manual",
+      "reasoning_effort": "high"
+    },
+    "param_summary": [
+      "Thinking: Manual",
+      "Effort: High"
+    ],
+    "configured_variant": false
+  },
+  "vending_machine": {
+    "results": [],
+    "generation_timing": {
+      "duration_seconds": 242.128,
+      "started_at": "2026-12-25T09:58:33+02:00",
+      "completed_at": "2026-12-25T10:02:35+02:00"
+    }
+  },
+  "calendar": {
+    "results": [
+      {
+        "implementation": "hy4_1_flash_effort_high_openrouter_12_2026",
+        "timestamp": "2026-12-25T10:14:35+02:00",
+        "metrics": {
+          "rubocop_offenses": 8,
+          "tests_passed": 19,
+          "total_tests": 23,
+          "success_rate": 0.8260869565217391,
+          "primary_metric": 0.8260869565217391,
+          "success": true
+        }
+      }
+    ],
+    "generation_timing": {
+      "duration_seconds": 61.561,
+      "started_at": "2026-12-25T10:02:35+02:00",
+      "completed_at": "2026-12-25T10:03:37+02:00"
+    },
+    "aggregate": {
+      "run_count": 1,
+      "metrics": {
+        "rubocop_offenses": 8.0,
+        "tests_passed": 19.0,
+        "total_tests": 23.0,
+        "success_rate": 0.826087,
+        "primary_metric": 0.826087,
+        "success": 1.0
+      },
+      "rubocop_offenses": 8,
+      "score": 82.75,
+      "score_breakdown": {
+        "success_score": 82.61,
+        "quality_score": 84.0
+      }
+    }
+  },
+  "parking_garage": {
+    "results": [
+      {
+        "implementation": "hy4_1_flash_effort_high_openrouter_12_2026",
+        "timestamp": "2026-12-25T10:14:35+02:00",
+        "metrics": {
+          "rubocop_offenses": 8,
+          "tests_passed": 21,
+          "total_tests": 39,
+          "success_rate": 0.5384615384615384,
+          "primary_metric": 0.5384615384615384,
+          "success": true
+        }
+      }
+    ],
+    "generation_timing": {
+      "duration_seconds": 186.166,
+      "started_at": "2026-12-25T10:03:37+02:00",
+      "completed_at": "2026-12-25T10:06:43+02:00"
+    },
+    "aggregate": {
+      "run_count": 1,
+      "metrics": {
+        "rubocop_offenses": 8.0,
+        "tests_passed": 21.0,
+        "total_tests": 39.0,
+        "success_rate": 0.538462,
+        "primary_metric": 0.538462,
+        "success": 1.0
+      },
+      "rubocop_offenses": 8,
+      "score": 56.87,
+      "score_breakdown": {
+        "success_score": 53.85,
+        "quality_score": 84.0
+      }
+    }
+  },
+  "school_library": {
+    "results": [
+      {
+        "implementation": "hy4_1_flash_effort_high_openrouter_12_2026",
+        "timestamp": "2026-12-25T10:14:35+02:00",
+        "metrics": {
+          "rubocop_offenses": 33,
+          "tests_passed": 23,
+          "total_tests": 28,
+          "success_rate": 0.8214285714285714,
+          "primary_metric": 0.8214285714285714,
+          "success": true
+        }
+      }
+    ],
+    "generation_timing": {
+      "duration_seconds": 471.813,
+      "started_at": "2026-12-25T10:06:43+02:00",
+      "completed_at": "2026-12-25T10:14:35+02:00"
+    },
+    "aggregate": {
+      "run_count": 1,
+      "metrics": {
+        "rubocop_offenses": 33.0,
+        "tests_passed": 23.0,
+        "total_tests": 28.0,
+        "success_rate": 0.821429,
+        "primary_metric": 0.821429,
+        "success": 1.0
+      },
+      "rubocop_offenses": 33,
+      "score": 77.33,
+      "score_breakdown": {
+        "success_score": 82.14,
+        "quality_score": 34.0
+      }
+    }
+  }
+}

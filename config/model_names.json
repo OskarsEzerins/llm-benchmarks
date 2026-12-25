@@ -223,6 +223,132 @@
       "configured_variant": false
     }
   },
+  "claude_fable_5_2_effort_high_openrouter_12_2026": {
+    "display_name": "Claude Fable 5.2 (Thinking High)",
+    "provider": "Anthropic",
+    "metadata": {
+      "variant_id": "auto::anthropic/claude-fable-5.2::effort_high",
+      "variant_key": "effort_high",
+      "provider": "Anthropic",
+      "family": "Claude",
+      "base_model_id": "anthropic/claude-fable-5.2",
+      "model_id": "anthropic/claude-fable-5.2",
+      "base_model_name": "Claude Fable 5.2",
+      "variant_label": "Thinking High",
+      "display_name": "Claude Fable 5.2 (Thinking High)",
+      "implementation_slug_prefix": "claude_fable_5_2_effort_high",
+      "legacy_slug_prefixes": [
+        "claude_fable_5_2"
+      ],
+      "source_tag": "openrouter",
+      "params": {
+        "reasoning": {
+          "effort": "high"
+        }
+      },
+      "request": {
+        "provider": "openrouter",
+        "params": {
+          "reasoning": {
+            "effort": "high"
+          }
+        }
+      },
+      "normalized": {
+        "thinking_mode": "manual",
+        "reasoning_effort": "high"
+      },
+      "param_summary": [
+        "Thinking: Manual",
+        "Effort: High"
+      ],
+      "configured_variant": false
+    }
+  },
+  "claude_fable_5_2_effort_low_openrouter_12_2026": {
+    "display_name": "Claude Fable 5.2 (Thinking Low)",
+    "provider": "Anthropic",
+    "metadata": {
+      "variant_id": "auto::anthropic/claude-fable-5.2::effort_low",
+      "variant_key": "effort_low",
+      "provider": "Anthropic",
+      "family": "Claude",
+      "base_model_id": "anthropic/claude-fable-5.2",
+      "model_id": "anthropic/claude-fable-5.2",
+      "base_model_name": "Claude Fable 5.2",
+      "variant_label": "Thinking Low",
+      "display_name": "Claude Fable 5.2 (Thinking Low)",
+      "implementation_slug_prefix": "claude_fable_5_2_effort_low",
+      "legacy_slug_prefixes": [
+        "claude_fable_5_2"
+      ],
+      "source_tag": "openrouter",
+      "params": {
+        "reasoning": {
+          "effort": "low"
+        }
+      },
+      "request": {
+        "provider": "openrouter",
+        "params": {
+          "reasoning": {
+            "effort": "low"
+          }
+        }
+      },
+      "normalized": {
+        "thinking_mode": "manual",
+        "reasoning_effort": "low"
+      },
+      "param_summary": [
+        "Thinking: Manual",
+        "Effort: Low"
+      ],
+      "configured_variant": false
+    }
+  },
+  "claude_fable_5_2_effort_medium_openrouter_12_2026": {
+    "display_name": "Claude Fable 5.2 (Thinking Medium)",
+    "provider": "Anthropic",
+    "metadata": {
+      "variant_id": "auto::anthropic/claude-fable-5.2::effort_medium",
+      "variant_key": "effort_medium",
+      "provider": "Anthropic",
+      "family": "Claude",
+      "base_model_id": "anthropic/claude-fable-5.2",
+      "model_id": "anthropic/claude-fable-5.2",
+      "base_model_name": "Claude Fable 5.2",
+      "variant_label": "Thinking Medium",
+      "display_name": "Claude Fable 5.2 (Thinking Medium)",
+      "implementation_slug_prefix": "claude_fable_5_2_effort_medium",
+      "legacy_slug_prefixes": [
+        "claude_fable_5_2"
+      ],
+      "source_tag": "openrouter",
+      "params": {
+        "reasoning": {
+          "effort": "medium"
+        }
+      },
+      "request": {
+        "provider": "openrouter",
+        "params": {
+          "reasoning": {
+            "effort": "medium"
+          }
+        }
+      },
+      "normalized": {
+        "thinking_mode": "manual",
+        "reasoning_effort": "medium"
+      },
+      "param_summary": [
+        "Thinking: Manual",
+        "Effort: Medium"
+      ],
+      "configured_variant": false
+    }
+  },
   "claude_fable_5_effort_high_openrouter_06_2026": {
     "display_name": "Claude Fable 5 (Thinking High)",
     "provider": "Anthropic",
@@ -512,6 +638,132 @@
   "claude_haiku_4_5_openrouter_10_2025": {
     "display_name": "Claude 4.5 Haiku",
     "provider": "Anthropic"
+  },
+  "claude_haiku_5_5_effort_high_openrouter_12_2026": {
+    "display_name": "Claude Haiku 5.5 (Thinking High)",
+    "provider": "Anthropic",
+    "metadata": {
+      "variant_id": "auto::anthropic/claude-haiku-5.5::effort_high",
+      "variant_key": "effort_high",
+      "provider": "Anthropic",
+      "family": "Claude",
+      "base_model_id": "anthropic/claude-haiku-5.5",
+      "model_id": "anthropic/claude-haiku-5.5",
+      "base_model_name": "Claude Haiku 5.5",
+      "variant_label": "Thinking High",
+      "display_name": "Claude Haiku 5.5 (Thinking High)",
+      "implementation_slug_prefix": "claude_haiku_5_5_effort_high",
+      "legacy_slug_prefixes": [
+        "claude_haiku_5_5"
+      ],
+      "source_tag": "openrouter",
+      "params": {
+        "reasoning": {
+          "effort": "high"
+        }
+      },
+      "request": {
+        "provider": "openrouter",
+        "params": {
+          "reasoning": {
+            "effort": "high"
+          }
+        }
+      },
+      "normalized": {
+        "thinking_mode": "manual",
+        "reasoning_effort": "high"
+      },
+      "param_summary": [
+        "Thinking: Manual",
+        "Effort: High"
+      ],
+      "configured_variant": false
+    }
+  },
+  "claude_haiku_5_5_effort_low_openrouter_12_2026": {
+    "display_name": "Claude Haiku 5.5 (Thinking Low)",
+    "provider": "Anthropic",
+    "metadata": {
+      "variant_id": "auto::anthropic/claude-haiku-5.5::effort_low",
+      "variant_key": "effort_low",
+      "provider": "Anthropic",
+      "family": "Claude",
+      "base_model_id": "anthropic/claude-haiku-5.5",
+      "model_id": "anthropic/claude-haiku-5.5",
+      "base_model_name": "Claude Haiku 5.5",
+      "variant_label": "Thinking Low",
+      "display_name": "Claude Haiku 5.5 (Thinking Low)",
+      "implementation_slug_prefix": "claude_haiku_5_5_effort_low",
+      "legacy_slug_prefixes": [
+        "claude_haiku_5_5"
+      ],
+      "source_tag": "openrouter",
+      "params": {
+        "reasoning": {
+          "effort": "low"
+        }
+      },
+      "request": {
+        "provider": "openrouter",
+        "params": {
+          "reasoning": {
+            "effort": "low"
+          }
+        }
+      },
+      "normalized": {
+        "thinking_mode": "manual",
+        "reasoning_effort": "low"
+      },
+      "param_summary": [
+        "Thinking: Manual",
+        "Effort: Low"
+      ],
+      "configured_variant": false
+    }
+  },
+  "claude_haiku_5_5_effort_medium_openrouter_12_2026": {
+    "display_name": "Claude Haiku 5.5 (Thinking Medium)",
+    "provider": "Anthropic",
+    "metadata": {
+      "variant_id": "auto::anthropic/claude-haiku-5.5::effort_medium",
+      "variant_key": "effort_medium",
+      "provider": "Anthropic",
+      "family": "Claude",
+      "base_model_id": "anthropic/claude-haiku-5.5",
+      "model_id": "anthropic/claude-haiku-5.5",
+      "base_model_name": "Claude Haiku 5.5",
+      "variant_label": "Thinking Medium",
+      "display_name": "Claude Haiku 5.5 (Thinking Medium)",
+      "implementation_slug_prefix": "claude_haiku_5_5_effort_medium",
+      "legacy_slug_prefixes": [
+        "claude_haiku_5_5"
+      ],
+      "source_tag": "openrouter",
+      "params": {
+        "reasoning": {
+          "effort": "medium"
+        }
+      },
+      "request": {
+        "provider": "openrouter",
+        "params": {
+          "reasoning": {
+            "effort": "medium"
+          }
+        }
+      },
+      "normalized": {
+        "thinking_mode": "manual",
+        "reasoning_effort": "medium"
+      },
+      "param_summary": [
+        "Thinking: Manual",
+        "Effort: Medium"
+      ],
+      "configured_variant": false
+    }
   },
   "claude_opus_4_1_openrouter_08_2025": {
     "display_name": "Claude Opus 4.1",
@@ -1129,6 +1381,132 @@
       "configured_variant": false
     }
   },
+  "claude_opus_5_6_effort_high_openrouter_12_2026": {
+    "display_name": "Claude Opus 5.6 (Thinking High)",
+    "provider": "Anthropic",
+    "metadata": {
+      "variant_id": "auto::anthropic/claude-opus-5.6::effort_high",
+      "variant_key": "effort_high",
+      "provider": "Anthropic",
+      "family": "Claude",
+      "base_model_id": "anthropic/claude-opus-5.6",
+      "model_id": "anthropic/claude-opus-5.6",
+      "base_model_name": "Claude Opus 5.6",
+      "variant_label": "Thinking High",
+      "display_name": "Claude Opus 5.6 (Thinking High)",
+      "implementation_slug_prefix": "claude_opus_5_6_effort_high",
+      "legacy_slug_prefixes": [
+        "claude_opus_5_6"
+      ],
+      "source_tag": "openrouter",
+      "params": {
+        "reasoning": {
+          "effort": "high"
+        }
+      },
+      "request": {
+        "provider": "openrouter",
+        "params": {
+          "reasoning": {
+            "effort": "high"
+          }
+        }
+      },
+      "normalized": {
+        "thinking_mode": "manual",
+        "reasoning_effort": "high"
+      },
+      "param_summary": [
+        "Thinking: Manual",
+        "Effort: High"
+      ],
+      "configured_variant": false
+    }
+  },
+  "claude_opus_5_6_effort_low_openrouter_12_2026": {
+    "display_name": "Claude Opus 5.6 (Thinking Low)",
+    "provider": "Anthropic",
+    "metadata": {
+      "variant_id": "auto::anthropic/claude-opus-5.6::effort_low",
+      "variant_key": "effort_low",
+      "provider": "Anthropic",
+      "family": "Claude",
+      "base_model_id": "anthropic/claude-opus-5.6",
+      "model_id": "anthropic/claude-opus-5.6",
+      "base_model_name": "Claude Opus 5.6",
+      "variant_label": "Thinking Low",
+      "display_name": "Claude Opus 5.6 (Thinking Low)",
+      "implementation_slug_prefix": "claude_opus_5_6_effort_low",
+      "legacy_slug_prefixes": [
+        "claude_opus_5_6"
+      ],
+      "source_tag": "openrouter",
+      "params": {
+        "reasoning": {
+          "effort": "low"
+        }
+      },
+      "request": {
+        "provider": "openrouter",
+        "params": {
+          "reasoning": {
+            "effort": "low"
+          }
+        }
+      },
+      "normalized": {
+        "thinking_mode": "manual",
+        "reasoning_effort": "low"
+      },
+      "param_summary": [
+        "Thinking: Manual",
+        "Effort: Low"
+      ],
+      "configured_variant": false
+    }
+  },
+  "claude_opus_5_6_effort_medium_openrouter_12_2026": {
+    "display_name": "Claude Opus 5.6 (Thinking Medium)",
+    "provider": "Anthropic",
+    "metadata": {
+      "variant_id": "auto::anthropic/claude-opus-5.6::effort_medium",
+      "variant_key": "effort_medium",
+      "provider": "Anthropic",
+      "family": "Claude",
+      "base_model_id": "anthropic/claude-opus-5.6",
+      "model_id": "anthropic/claude-opus-5.6",
+      "base_model_name": "Claude Opus 5.6",
+      "variant_label": "Thinking Medium",
+      "display_name": "Claude Opus 5.6 (Thinking Medium)",
+      "implementation_slug_prefix": "claude_opus_5_6_effort_medium",
+      "legacy_slug_prefixes": [
+        "claude_opus_5_6"
+      ],
+      "source_tag": "openrouter",
+      "params": {
+        "reasoning": {
+          "effort": "medium"
+        }
+      },
+      "request": {
+        "provider": "openrouter",
+        "params": {
+          "reasoning": {
+            "effort": "medium"
+          }
+        }
+      },
+      "normalized": {
+        "thinking_mode": "manual",
+        "reasoning_effort": "medium"
+      },
+      "param_summary": [
+        "Thinking: Manual",
+        "Effort: Medium"
+      ],
+      "configured_variant": false
+    }
+  },
   "claude_opus_5_effort_high_openrouter_07_2026": {
     "display_name": "Claude Opus 5 (Thinking High)",
     "provider": "Anthropic",
@@ -1435,6 +1813,132 @@
       "param_summary": [
         "Thinking: Off",
         "Effort: None"
+      ],
+      "configured_variant": false
+    }
+  },
+  "claude_sonnet_5_6_effort_high_openrouter_12_2026": {
+    "display_name": "Claude Sonnet 5.6 (Thinking High)",
+    "provider": "Anthropic",
+    "metadata": {
+      "variant_id": "auto::anthropic/claude-sonnet-5.6::effort_high",
+      "variant_key": "effort_high",
+      "provider": "Anthropic",
+      "family": "Claude",
+      "base_model_id": "anthropic/claude-sonnet-5.6",
+      "model_id": "anthropic/claude-sonnet-5.6",
+      "base_model_name": "Claude Sonnet 5.6",
+      "variant_label": "Thinking High",
+      "display_name": "Claude Sonnet 5.6 (Thinking High)",
+      "implementation_slug_prefix": "claude_sonnet_5_6_effort_high",
+      "legacy_slug_prefixes": [
+        "claude_sonnet_5_6"
+      ],
+      "source_tag": "openrouter",
+      "params": {
+        "reasoning": {
+          "effort": "high"
+        }
+      },
+      "request": {
+        "provider": "openrouter",
+        "params": {
+          "reasoning": {
+            "effort": "high"
+          }
+        }
+      },
+      "normalized": {
+        "thinking_mode": "manual",
+        "reasoning_effort": "high"
+      },
+      "param_summary": [
+        "Thinking: Manual",
+        "Effort: High"
+      ],
+      "configured_variant": false
+    }
+  },
+  "claude_sonnet_5_6_effort_low_openrouter_12_2026": {
+    "display_name": "Claude Sonnet 5.6 (Thinking Low)",
+    "provider": "Anthropic",
+    "metadata": {
+      "variant_id": "auto::anthropic/claude-sonnet-5.6::effort_low",
+      "variant_key": "effort_low",
+      "provider": "Anthropic",
+      "family": "Claude",
+      "base_model_id": "anthropic/claude-sonnet-5.6",
+      "model_id": "anthropic/claude-sonnet-5.6",
+      "base_model_name": "Claude Sonnet 5.6",
+      "variant_label": "Thinking Low",
+      "display_name": "Claude Sonnet 5.6 (Thinking Low)",
+      "implementation_slug_prefix": "claude_sonnet_5_6_effort_low",
+      "legacy_slug_prefixes": [
+        "claude_sonnet_5_6"
+      ],
+      "source_tag": "openrouter",
+      "params": {
+        "reasoning": {
+          "effort": "low"
+        }
+      },
+      "request": {
+        "provider": "openrouter",
+        "params": {
+          "reasoning": {
+            "effort": "low"
+          }
+        }
+      },
+      "normalized": {
+        "thinking_mode": "manual",
+        "reasoning_effort": "low"
+      },
+      "param_summary": [
+        "Thinking: Manual",
+        "Effort: Low"
+      ],
+      "configured_variant": false
+    }
+  },
+  "claude_sonnet_5_6_effort_medium_openrouter_12_2026": {
+    "display_name": "Claude Sonnet 5.6 (Thinking Medium)",
+    "provider": "Anthropic",
+    "metadata": {
+      "variant_id": "auto::anthropic/claude-sonnet-5.6::effort_medium",
+      "variant_key": "effort_medium",
+      "provider": "Anthropic",
+      "family": "Claude",
+      "base_model_id": "anthropic/claude-sonnet-5.6",
+      "model_id": "anthropic/claude-sonnet-5.6",
+      "base_model_name": "Claude Sonnet 5.6",
+      "variant_label": "Thinking Medium",
+      "display_name": "Claude Sonnet 5.6 (Thinking Medium)",
+      "implementation_slug_prefix": "claude_sonnet_5_6_effort_medium",
+      "legacy_slug_prefixes": [
+        "claude_sonnet_5_6"
+      ],
+      "source_tag": "openrouter",
+      "params": {
+        "reasoning": {
+          "effort": "medium"
+        }
+      },
+      "request": {
+        "provider": "openrouter",
+        "params": {
+          "reasoning": {
+            "effort": "medium"
+          }
+        }
+      },
+      "normalized": {
+        "thinking_mode": "manual",
+        "reasoning_effort": "medium"
+      },
+      "param_summary": [
+        "Thinking: Manual",
+        "Effort: Medium"
       ],
       "configured_variant": false
     }
@@ -1769,6 +2273,90 @@
       "param_summary": [
         "Thinking: Manual",
         "Effort: Medium"
+      ],
+      "configured_variant": false
+    }
+  },
+  "deepseek_v4_1_flash_1214_effort_high_openrouter_12_2026": {
+    "display_name": "DeepSeek V4.1 Flash 1214 (Thinking High)",
+    "provider": "DeepSeek",
+    "metadata": {
+      "variant_id": "auto::deepseek/deepseek-v4.1-flash-1214::effort_high",
+      "variant_key": "effort_high",
+      "provider": "DeepSeek",
+      "family": "DeepSeek",
+      "base_model_id": "deepseek/deepseek-v4.1-flash-1214",
+      "model_id": "deepseek/deepseek-v4.1-flash-1214",
+      "base_model_name": "DeepSeek V4.1 Flash 1214",
+      "variant_label": "Thinking High",
+      "display_name": "DeepSeek V4.1 Flash 1214 (Thinking High)",
+      "implementation_slug_prefix": "deepseek_v4_1_flash_1214_effort_high",
+      "legacy_slug_prefixes": [
+        "deepseek_v4_1_flash_1214"
+      ],
+      "source_tag": "openrouter",
+      "params": {
+        "reasoning": {
+          "effort": "high"
+        }
+      },
+      "request": {
+        "provider": "openrouter",
+        "params": {
+          "reasoning": {
+            "effort": "high"
+          }
+        }
+      },
+      "normalized": {
+        "thinking_mode": "manual",
+        "reasoning_effort": "high"
+      },
+      "param_summary": [
+        "Thinking: Manual",
+        "Effort: High"
+      ],
+      "configured_variant": false
+    }
+  },
+  "deepseek_v4_1_flash_1214_effort_low_openrouter_12_2026": {
+    "display_name": "DeepSeek V4.1 Flash 1214 (Thinking Low)",
+    "provider": "DeepSeek",
+    "metadata": {
+      "variant_id": "auto::deepseek/deepseek-v4.1-flash-1214::effort_low",
+      "variant_key": "effort_low",
+      "provider": "DeepSeek",
+      "family": "DeepSeek",
+      "base_model_id": "deepseek/deepseek-v4.1-flash-1214",
+      "model_id": "deepseek/deepseek-v4.1-flash-1214",
+      "base_model_name": "DeepSeek V4.1 Flash 1214",
+      "variant_label": "Thinking Low",
+      "display_name": "DeepSeek V4.1 Flash 1214 (Thinking Low)",
+      "implementation_slug_prefix": "deepseek_v4_1_flash_1214_effort_low",
+      "legacy_slug_prefixes": [
+        "deepseek_v4_1_flash_1214"
+      ],
+      "source_tag": "openrouter",
+      "params": {
+        "reasoning": {
+          "effort": "low"
+        }
+      },
+      "request": {
+        "provider": "openrouter",
+        "params": {
+          "reasoning": {
+            "effort": "low"
+          }
+        }
+      },
+      "normalized": {
+        "thinking_mode": "manual",
+        "reasoning_effort": "low"
+      },
+      "param_summary": [
+        "Thinking: Manual",
+        "Effort: Low"
       ],
       "configured_variant": false
     }
@@ -2939,6 +3527,258 @@
       "configured_variant": false
     }
   },
+  "gemini_4_neon_effort_high_openrouter_12_2026": {
+    "display_name": "Gemini 4 Neon (Thinking High)",
+    "provider": "Google",
+    "metadata": {
+      "variant_id": "auto::google/gemini-4-neon::effort_high",
+      "variant_key": "effort_high",
+      "provider": "Google",
+      "family": "Gemini",
+      "base_model_id": "google/gemini-4-neon",
+      "model_id": "google/gemini-4-neon",
+      "base_model_name": "Gemini 4 Neon",
+      "variant_label": "Thinking High",
+      "display_name": "Gemini 4 Neon (Thinking High)",
+      "implementation_slug_prefix": "gemini_4_neon_effort_high",
+      "legacy_slug_prefixes": [
+        "gemini_4_neon"
+      ],
+      "source_tag": "openrouter",
+      "params": {
+        "reasoning": {
+          "effort": "high"
+        }
+      },
+      "request": {
+        "provider": "openrouter",
+        "params": {
+          "reasoning": {
+            "effort": "high"
+          }
+        }
+      },
+      "normalized": {
+        "thinking_mode": "manual",
+        "reasoning_effort": "high"
+      },
+      "param_summary": [
+        "Thinking: Manual",
+        "Effort: High"
+      ],
+      "configured_variant": false
+    }
+  },
+  "gemini_4_neon_effort_low_openrouter_12_2026": {
+    "display_name": "Gemini 4 Neon (Thinking Low)",
+    "provider": "Google",
+    "metadata": {
+      "variant_id": "auto::google/gemini-4-neon::effort_low",
+      "variant_key": "effort_low",
+      "provider": "Google",
+      "family": "Gemini",
+      "base_model_id": "google/gemini-4-neon",
+      "model_id": "google/gemini-4-neon",
+      "base_model_name": "Gemini 4 Neon",
+      "variant_label": "Thinking Low",
+      "display_name": "Gemini 4 Neon (Thinking Low)",
+      "implementation_slug_prefix": "gemini_4_neon_effort_low",
+      "legacy_slug_prefixes": [
+        "gemini_4_neon"
+      ],
+      "source_tag": "openrouter",
+      "params": {
+        "reasoning": {
+          "effort": "low"
+        }
+      },
+      "request": {
+        "provider": "openrouter",
+        "params": {
+          "reasoning": {
+            "effort": "low"
+          }
+        }
+      },
+      "normalized": {
+        "thinking_mode": "manual",
+        "reasoning_effort": "low"
+      },
+      "param_summary": [
+        "Thinking: Manual",
+        "Effort: Low"
+      ],
+      "configured_variant": false
+    }
+  },
+  "gemini_4_neon_effort_medium_openrouter_12_2026": {
+    "display_name": "Gemini 4 Neon (Thinking Medium)",
+    "provider": "Google",
+    "metadata": {
+      "variant_id": "auto::google/gemini-4-neon::effort_medium",
+      "variant_key": "effort_medium",
+      "provider": "Google",
+      "family": "Gemini",
+      "base_model_id": "google/gemini-4-neon",
+      "model_id": "google/gemini-4-neon",
+      "base_model_name": "Gemini 4 Neon",
+      "variant_label": "Thinking Medium",
+      "display_name": "Gemini 4 Neon (Thinking Medium)",
+      "implementation_slug_prefix": "gemini_4_neon_effort_medium",
+      "legacy_slug_prefixes": [
+        "gemini_4_neon"
+      ],
+      "source_tag": "openrouter",
+      "params": {
+        "reasoning": {
+          "effort": "medium"
+        }
+      },
+      "request": {
+        "provider": "openrouter",
+        "params": {
+          "reasoning": {
+            "effort": "medium"
+          }
+        }
+      },
+      "normalized": {
+        "thinking_mode": "manual",
+        "reasoning_effort": "medium"
+      },
+      "param_summary": [
+        "Thinking: Manual",
+        "Effort: Medium"
+      ],
+      "configured_variant": false
+    }
+  },
+  "gemini_helium_effort_high_openrouter_12_2026": {
+    "display_name": "Gemini Helium (Thinking High)",
+    "provider": "Google",
+    "metadata": {
+      "variant_id": "auto::google/gemini-helium::effort_high",
+      "variant_key": "effort_high",
+      "provider": "Google",
+      "family": "Gemini",
+      "base_model_id": "google/gemini-helium",
+      "model_id": "google/gemini-helium",
+      "base_model_name": "Gemini Helium",
+      "variant_label": "Thinking High",
+      "display_name": "Gemini Helium (Thinking High)",
+      "implementation_slug_prefix": "gemini_helium_effort_high",
+      "legacy_slug_prefixes": [
+        "gemini_helium"
+      ],
+      "source_tag": "openrouter",
+      "params": {
+        "reasoning": {
+          "effort": "high"
+        }
+      },
+      "request": {
+        "provider": "openrouter",
+        "params": {
+          "reasoning": {
+            "effort": "high"
+          }
+        }
+      },
+      "normalized": {
+        "thinking_mode": "manual",
+        "reasoning_effort": "high"
+      },
+      "param_summary": [
+        "Thinking: Manual",
+        "Effort: High"
+      ],
+      "configured_variant": false
+    }
+  },
+  "gemini_helium_effort_low_openrouter_12_2026": {
+    "display_name": "Gemini Helium (Thinking Low)",
+    "provider": "Google",
+    "metadata": {
+      "variant_id": "auto::google/gemini-helium::effort_low",
+      "variant_key": "effort_low",
+      "provider": "Google",
+      "family": "Gemini",
+      "base_model_id": "google/gemini-helium",
+      "model_id": "google/gemini-helium",
+      "base_model_name": "Gemini Helium",
+      "variant_label": "Thinking Low",
+      "display_name": "Gemini Helium (Thinking Low)",
+      "implementation_slug_prefix": "gemini_helium_effort_low",
+      "legacy_slug_prefixes": [
+        "gemini_helium"
+      ],
+      "source_tag": "openrouter",
+      "params": {
+        "reasoning": {
+          "effort": "low"
+        }
+      },
+      "request": {
+        "provider": "openrouter",
+        "params": {
+          "reasoning": {
+            "effort": "low"
+          }
+        }
+      },
+      "normalized": {
+        "thinking_mode": "manual",
+        "reasoning_effort": "low"
+      },
+      "param_summary": [
+        "Thinking: Manual",
+        "Effort: Low"
+      ],
+      "configured_variant": false
+    }
+  },
+  "gemini_helium_effort_medium_openrouter_12_2026": {
+    "display_name": "Gemini Helium (Thinking Medium)",
+    "provider": "Google",
+    "metadata": {
+      "variant_id": "auto::google/gemini-helium::effort_medium",
+      "variant_key": "effort_medium",
+      "provider": "Google",
+      "family": "Gemini",
+      "base_model_id": "google/gemini-helium",
+      "model_id": "google/gemini-helium",
+      "base_model_name": "Gemini Helium",
+      "variant_label": "Thinking Medium",
+      "display_name": "Gemini Helium (Thinking Medium)",
+      "implementation_slug_prefix": "gemini_helium_effort_medium",
+      "legacy_slug_prefixes": [
+        "gemini_helium"
+      ],
+      "source_tag": "openrouter",
+      "params": {
+        "reasoning": {
+          "effort": "medium"
+        }
+      },
+      "request": {
+        "provider": "openrouter",
+        "params": {
+          "reasoning": {
+            "effort": "medium"
+          }
+        }
+      },
+      "normalized": {
+        "thinking_mode": "manual",
+        "reasoning_effort": "medium"
+      },
+      "param_summary": [
+        "Thinking: Manual",
+        "Effort: Medium"
+      ],
+      "configured_variant": false
+    }
+  },
   "gemma_3_27b_it_free_openrouter_05_2025": {
     "display_name": "Gemma 3 27B IT",
     "provider": "Google"
@@ -3833,6 +4673,90 @@
       "configured_variant": false
     }
   },
+  "glm_5_4_effort_high_openrouter_12_2026": {
+    "display_name": "GLM 5.4 (Thinking High)",
+    "provider": "Z Ai",
+    "metadata": {
+      "variant_id": "auto::z-ai/glm-5.4::effort_high",
+      "variant_key": "effort_high",
+      "provider": "Z Ai",
+      "family": "Z Ai",
+      "base_model_id": "z-ai/glm-5.4",
+      "model_id": "z-ai/glm-5.4",
+      "base_model_name": "GLM 5.4",
+      "variant_label": "Thinking High",
+      "display_name": "GLM 5.4 (Thinking High)",
+      "implementation_slug_prefix": "glm_5_4_effort_high",
+      "legacy_slug_prefixes": [
+        "glm_5_4"
+      ],
+      "source_tag": "openrouter",
+      "params": {
+        "reasoning": {
+          "effort": "high"
+        }
+      },
+      "request": {
+        "provider": "openrouter",
+        "params": {
+          "reasoning": {
+            "effort": "high"
+          }
+        }
+      },
+      "normalized": {
+        "thinking_mode": "manual",
+        "reasoning_effort": "high"
+      },
+      "param_summary": [
+        "Thinking: Manual",
+        "Effort: High"
+      ],
+      "configured_variant": false
+    }
+  },
+  "glm_5_4_effort_low_openrouter_12_2026": {
+    "display_name": "GLM 5.4 (Thinking Low)",
+    "provider": "Z Ai",
+    "metadata": {
+      "variant_id": "auto::z-ai/glm-5.4::effort_low",
+      "variant_key": "effort_low",
+      "provider": "Z Ai",
+      "family": "Z Ai",
+      "base_model_id": "z-ai/glm-5.4",
+      "model_id": "z-ai/glm-5.4",
+      "base_model_name": "GLM 5.4",
+      "variant_label": "Thinking Low",
+      "display_name": "GLM 5.4 (Thinking Low)",
+      "implementation_slug_prefix": "glm_5_4_effort_low",
+      "legacy_slug_prefixes": [
+        "glm_5_4"
+      ],
+      "source_tag": "openrouter",
+      "params": {
+        "reasoning": {
+          "effort": "low"
+        }
+      },
+      "request": {
+        "provider": "openrouter",
+        "params": {
+          "reasoning": {
+            "effort": "low"
+          }
+        }
+      },
+      "normalized": {
+        "thinking_mode": "manual",
+        "reasoning_effort": "low"
+      },
+      "param_summary": [
+        "Thinking: Manual",
+        "Effort: Low"
+      ],
+      "configured_variant": false
+    }
+  },
   "glm_5_openrouter_02_2026": {
     "display_name": "GLM 5",
     "provider": "Z.AI"
@@ -4120,6 +5044,48 @@
   "horizon_beta_openrouter_08_2025": {
     "display_name": "Horizon Beta",
     "provider": "Other"
+  },
+  "hy4_1_flash_effort_high_openrouter_12_2026": {
+    "display_name": "Hy4.1 flash (Thinking High)",
+    "provider": "Tencent",
+    "metadata": {
+      "variant_id": "auto::tencent/hy4.1-flash::effort_high",
+      "variant_key": "effort_high",
+      "provider": "Tencent",
+      "family": "Tencent",
+      "base_model_id": "tencent/hy4.1-flash",
+      "model_id": "tencent/hy4.1-flash",
+      "base_model_name": "Hy4.1 flash",
+      "variant_label": "Thinking High",
+      "display_name": "Hy4.1 flash (Thinking High)",
+      "implementation_slug_prefix": "hy4_1_flash_effort_high",
+      "legacy_slug_prefixes": [
+        "hy4_1_flash"
+      ],
+      "source_tag": "openrouter",
+      "params": {
+        "reasoning": {
+          "effort": "high"
+        }
+      },
+      "request": {
+        "provider": "openrouter",
+        "params": {
+          "reasoning": {
+            "effort": "high"
+          }
+        }
+      },
+      "normalized": {
+        "thinking_mode": "manual",
+        "reasoning_effort": "high"
+      },
+      "param_summary": [
+        "Thinking: Manual",
+        "Effort: High"
+      ],
+      "configured_variant": false
+    }
   },
   "kimi_k2_0905_openrouter_10_2025": {
     "display_name": "Kimi K2 (0905)",
@@ -4477,6 +5443,90 @@
     "display_name": "Kimi K2 Thinking",
     "provider": "Moonshot AI"
   },
+  "kimi_k3_1_pro_effort_high_openrouter_12_2026": {
+    "display_name": "Kimi K3.1 Pro (Thinking High)",
+    "provider": "Moonshotai",
+    "metadata": {
+      "variant_id": "auto::moonshotai/kimi-k3.1-pro::effort_high",
+      "variant_key": "effort_high",
+      "provider": "Moonshotai",
+      "family": "Moonshotai",
+      "base_model_id": "moonshotai/kimi-k3.1-pro",
+      "model_id": "moonshotai/kimi-k3.1-pro",
+      "base_model_name": "Kimi K3.1 Pro",
+      "variant_label": "Thinking High",
+      "display_name": "Kimi K3.1 Pro (Thinking High)",
+      "implementation_slug_prefix": "kimi_k3_1_pro_effort_high",
+      "legacy_slug_prefixes": [
+        "kimi_k3_1_pro"
+      ],
+      "source_tag": "openrouter",
+      "params": {
+        "reasoning": {
+          "effort": "high"
+        }
+      },
+      "request": {
+        "provider": "openrouter",
+        "params": {
+          "reasoning": {
+            "effort": "high"
+          }
+        }
+      },
+      "normalized": {
+        "thinking_mode": "manual",
+        "reasoning_effort": "high"
+      },
+      "param_summary": [
+        "Thinking: Manual",
+        "Effort: High"
+      ],
+      "configured_variant": false
+    }
+  },
+  "kimi_k3_1_pro_effort_low_openrouter_12_2026": {
+    "display_name": "Kimi K3.1 Pro (Thinking Low)",
+    "provider": "Moonshotai",
+    "metadata": {
+      "variant_id": "auto::moonshotai/kimi-k3.1-pro::effort_low",
+      "variant_key": "effort_low",
+      "provider": "Moonshotai",
+      "family": "Moonshotai",
+      "base_model_id": "moonshotai/kimi-k3.1-pro",
+      "model_id": "moonshotai/kimi-k3.1-pro",
+      "base_model_name": "Kimi K3.1 Pro",
+      "variant_label": "Thinking Low",
+      "display_name": "Kimi K3.1 Pro (Thinking Low)",
+      "implementation_slug_prefix": "kimi_k3_1_pro_effort_low",
+      "legacy_slug_prefixes": [
+        "kimi_k3_1_pro"
+      ],
+      "source_tag": "openrouter",
+      "params": {
+        "reasoning": {
+          "effort": "low"
+        }
+      },
+      "request": {
+        "provider": "openrouter",
+        "params": {
+          "reasoning": {
+            "effort": "low"
+          }
+        }
+      },
+      "normalized": {
+        "thinking_mode": "manual",
+        "reasoning_effort": "low"
+      },
+      "param_summary": [
+        "Thinking: Manual",
+        "Effort: Low"
+      ],
+      "configured_variant": false
+    }
+  },
   "kimi_k3_effort_high_openrouter_07_2026": {
     "display_name": "Kimi K3 (Thinking High)",
     "provider": "Moonshotai",
@@ -4761,9 +5811,261 @@
     "display_name": "MiniMax M2.5",
     "provider": "Minimax"
   },
+  "minimax_m4_effort_high_openrouter_12_2026": {
+    "display_name": "MiniMax M4 (Thinking High)",
+    "provider": "Minimax",
+    "metadata": {
+      "variant_id": "auto::minimax/minimax-m4::effort_high",
+      "variant_key": "effort_high",
+      "provider": "Minimax",
+      "family": "Minimax",
+      "base_model_id": "minimax/minimax-m4",
+      "model_id": "minimax/minimax-m4",
+      "base_model_name": "MiniMax M4",
+      "variant_label": "Thinking High",
+      "display_name": "MiniMax M4 (Thinking High)",
+      "implementation_slug_prefix": "minimax_m4_effort_high",
+      "legacy_slug_prefixes": [
+        "minimax_m4"
+      ],
+      "source_tag": "openrouter",
+      "params": {
+        "reasoning": {
+          "effort": "high"
+        }
+      },
+      "request": {
+        "provider": "openrouter",
+        "params": {
+          "reasoning": {
+            "effort": "high"
+          }
+        }
+      },
+      "normalized": {
+        "thinking_mode": "manual",
+        "reasoning_effort": "high"
+      },
+      "param_summary": [
+        "Thinking: Manual",
+        "Effort: High"
+      ],
+      "configured_variant": false
+    }
+  },
+  "minimax_m4_effort_low_openrouter_12_2026": {
+    "display_name": "MiniMax M4 (Thinking Low)",
+    "provider": "Minimax",
+    "metadata": {
+      "variant_id": "auto::minimax/minimax-m4::effort_low",
+      "variant_key": "effort_low",
+      "provider": "Minimax",
+      "family": "Minimax",
+      "base_model_id": "minimax/minimax-m4",
+      "model_id": "minimax/minimax-m4",
+      "base_model_name": "MiniMax M4",
+      "variant_label": "Thinking Low",
+      "display_name": "MiniMax M4 (Thinking Low)",
+      "implementation_slug_prefix": "minimax_m4_effort_low",
+      "legacy_slug_prefixes": [
+        "minimax_m4"
+      ],
+      "source_tag": "openrouter",
+      "params": {
+        "reasoning": {
+          "effort": "low"
+        }
+      },
+      "request": {
+        "provider": "openrouter",
+        "params": {
+          "reasoning": {
+            "effort": "low"
+          }
+        }
+      },
+      "normalized": {
+        "thinking_mode": "manual",
+        "reasoning_effort": "low"
+      },
+      "param_summary": [
+        "Thinking: Manual",
+        "Effort: Low"
+      ],
+      "configured_variant": false
+    }
+  },
+  "minimax_m4_effort_medium_openrouter_12_2026": {
+    "display_name": "MiniMax M4 (Thinking Medium)",
+    "provider": "Minimax",
+    "metadata": {
+      "variant_id": "auto::minimax/minimax-m4::effort_medium",
+      "variant_key": "effort_medium",
+      "provider": "Minimax",
+      "family": "Minimax",
+      "base_model_id": "minimax/minimax-m4",
+      "model_id": "minimax/minimax-m4",
+      "base_model_name": "MiniMax M4",
+      "variant_label": "Thinking Medium",
+      "display_name": "MiniMax M4 (Thinking Medium)",
+      "implementation_slug_prefix": "minimax_m4_effort_medium",
+      "legacy_slug_prefixes": [
+        "minimax_m4"
+      ],
+      "source_tag": "openrouter",
+      "params": {
+        "reasoning": {
+          "effort": "medium"
+        }
+      },
+      "request": {
+        "provider": "openrouter",
+        "params": {
+          "reasoning": {
+            "effort": "medium"
+          }
+        }
+      },
+      "normalized": {
+        "thinking_mode": "manual",
+        "reasoning_effort": "medium"
+      },
+      "param_summary": [
+        "Thinking: Manual",
+        "Effort: Medium"
+      ],
+      "configured_variant": false
+    }
+  },
+  "mistral_5_flash_effort_high_openrouter_12_2026": {
+    "display_name": "Mistral 5 Flash (Thinking High)",
+    "provider": "Mistral",
+    "metadata": {
+      "variant_id": "auto::mistralai/mistral-5-flash::effort_high",
+      "variant_key": "effort_high",
+      "provider": "Mistral",
+      "family": "Mistral",
+      "base_model_id": "mistralai/mistral-5-flash",
+      "model_id": "mistralai/mistral-5-flash",
+      "base_model_name": "Mistral 5 Flash",
+      "variant_label": "Thinking High",
+      "display_name": "Mistral 5 Flash (Thinking High)",
+      "implementation_slug_prefix": "mistral_5_flash_effort_high",
+      "legacy_slug_prefixes": [
+        "mistral_5_flash"
+      ],
+      "source_tag": "openrouter",
+      "params": {
+        "reasoning": {
+          "effort": "high"
+        }
+      },
+      "request": {
+        "provider": "openrouter",
+        "params": {
+          "reasoning": {
+            "effort": "high"
+          }
+        }
+      },
+      "normalized": {
+        "thinking_mode": "manual",
+        "reasoning_effort": "high"
+      },
+      "param_summary": [
+        "Thinking: Manual",
+        "Effort: High"
+      ],
+      "configured_variant": false
+    }
+  },
+  "mistral_5_flash_effort_low_openrouter_12_2026": {
+    "display_name": "Mistral 5 Flash (Thinking Low)",
+    "provider": "Mistral",
+    "metadata": {
+      "variant_id": "auto::mistralai/mistral-5-flash::effort_low",
+      "variant_key": "effort_low",
+      "provider": "Mistral",
+      "family": "Mistral",
+      "base_model_id": "mistralai/mistral-5-flash",
+      "model_id": "mistralai/mistral-5-flash",
+      "base_model_name": "Mistral 5 Flash",
+      "variant_label": "Thinking Low",
+      "display_name": "Mistral 5 Flash (Thinking Low)",
+      "implementation_slug_prefix": "mistral_5_flash_effort_low",
+      "legacy_slug_prefixes": [
+        "mistral_5_flash"
+      ],
+      "source_tag": "openrouter",
+      "params": {
+        "reasoning": {
+          "effort": "low"
+        }
+      },
+      "request": {
+        "provider": "openrouter",
+        "params": {
+          "reasoning": {
+            "effort": "low"
+          }
+        }
+      },
+      "normalized": {
+        "thinking_mode": "manual",
+        "reasoning_effort": "low"
+      },
+      "param_summary": [
+        "Thinking: Manual",
+        "Effort: Low"
+      ],
+      "configured_variant": false
+    }
+  },
   "mistral_large_2512_openrouter_12_2025": {
     "display_name": "Mistral Large 25.12",
     "provider": "Mistral"
+  },
+  "mistral_large_4_0_effort_high_openrouter_12_2026": {
+    "display_name": "Mistral Large 4 (Thinking High)",
+    "provider": "Mistral",
+    "metadata": {
+      "variant_id": "auto::mistralai/mistral-large-4-0::effort_high",
+      "variant_key": "effort_high",
+      "provider": "Mistral",
+      "family": "Mistral",
+      "base_model_id": "mistralai/mistral-large-4-0",
+      "model_id": "mistralai/mistral-large-4-0",
+      "base_model_name": "Mistral Large 4",
+      "variant_label": "Thinking High",
+      "display_name": "Mistral Large 4 (Thinking High)",
+      "implementation_slug_prefix": "mistral_large_4_0_effort_high",
+      "legacy_slug_prefixes": [
+        "mistral_large_4_0"
+      ],
+      "source_tag": "openrouter",
+      "params": {
+        "reasoning": {
+          "effort": "high"
+        }
+      },
+      "request": {
+        "provider": "openrouter",
+        "params": {
+          "reasoning": {
+            "effort": "high"
+          }
+        }
+      },
+      "normalized": {
+        "thinking_mode": "manual",
+        "reasoning_effort": "high"
+      },
+      "param_summary": [
+        "Thinking: Manual",
+        "Effort: High"
+      ],
+      "configured_variant": false
+    }
   },
   "mistral_medium_3_openrouter_08_2025": {
     "display_name": "Mistral Medium 3",
@@ -4772,6 +6074,132 @@
   "mistral_web_03_2025": {
     "display_name": "Mistral (Web)",
     "provider": "Mistral"
+  },
+  "muse_ember_1_1_effort_high_openrouter_12_2026": {
+    "display_name": "Muse Ember 1.1 (Thinking High)",
+    "provider": "Meta",
+    "metadata": {
+      "variant_id": "auto::meta/muse-ember-1.1::effort_high",
+      "variant_key": "effort_high",
+      "provider": "Meta",
+      "family": "Meta",
+      "base_model_id": "meta/muse-ember-1.1",
+      "model_id": "meta/muse-ember-1.1",
+      "base_model_name": "Muse Ember 1.1",
+      "variant_label": "Thinking High",
+      "display_name": "Muse Ember 1.1 (Thinking High)",
+      "implementation_slug_prefix": "muse_ember_1_1_effort_high",
+      "legacy_slug_prefixes": [
+        "muse_ember_1_1"
+      ],
+      "source_tag": "openrouter",
+      "params": {
+        "reasoning": {
+          "effort": "high"
+        }
+      },
+      "request": {
+        "provider": "openrouter",
+        "params": {
+          "reasoning": {
+            "effort": "high"
+          }
+        }
+      },
+      "normalized": {
+        "thinking_mode": "manual",
+        "reasoning_effort": "high"
+      },
+      "param_summary": [
+        "Thinking: Manual",
+        "Effort: High"
+      ],
+      "configured_variant": false
+    }
+  },
+  "muse_ember_1_1_effort_low_openrouter_12_2026": {
+    "display_name": "Muse Ember 1.1 (Thinking Low)",
+    "provider": "Meta",
+    "metadata": {
+      "variant_id": "auto::meta/muse-ember-1.1::effort_low",
+      "variant_key": "effort_low",
+      "provider": "Meta",
+      "family": "Meta",
+      "base_model_id": "meta/muse-ember-1.1",
+      "model_id": "meta/muse-ember-1.1",
+      "base_model_name": "Muse Ember 1.1",
+      "variant_label": "Thinking Low",
+      "display_name": "Muse Ember 1.1 (Thinking Low)",
+      "implementation_slug_prefix": "muse_ember_1_1_effort_low",
+      "legacy_slug_prefixes": [
+        "muse_ember_1_1"
+      ],
+      "source_tag": "openrouter",
+      "params": {
+        "reasoning": {
+          "effort": "low"
+        }
+      },
+      "request": {
+        "provider": "openrouter",
+        "params": {
+          "reasoning": {
+            "effort": "low"
+          }
+        }
+      },
+      "normalized": {
+        "thinking_mode": "manual",
+        "reasoning_effort": "low"
+      },
+      "param_summary": [
+        "Thinking: Manual",
+        "Effort: Low"
+      ],
+      "configured_variant": false
+    }
+  },
+  "muse_ember_1_1_effort_medium_openrouter_12_2026": {
+    "display_name": "Muse Ember 1.1 (Thinking Medium)",
+    "provider": "Meta",
+    "metadata": {
+      "variant_id": "auto::meta/muse-ember-1.1::effort_medium",
+      "variant_key": "effort_medium",
+      "provider": "Meta",
+      "family": "Meta",
+      "base_model_id": "meta/muse-ember-1.1",
+      "model_id": "meta/muse-ember-1.1",
+      "base_model_name": "Muse Ember 1.1",
+      "variant_label": "Thinking Medium",
+      "display_name": "Muse Ember 1.1 (Thinking Medium)",
+      "implementation_slug_prefix": "muse_ember_1_1_effort_medium",
+      "legacy_slug_prefixes": [
+        "muse_ember_1_1"
+      ],
+      "source_tag": "openrouter",
+      "params": {
+        "reasoning": {
+          "effort": "medium"
+        }
+      },
+      "request": {
+        "provider": "openrouter",
+        "params": {
+          "reasoning": {
+            "effort": "medium"
+          }
+        }
+      },
+      "normalized": {
+        "thinking_mode": "manual",
+        "reasoning_effort": "medium"
+      },
+      "param_summary": [
+        "Thinking: Manual",
+        "Effort: Medium"
+      ],
+      "configured_variant": false
+    }
   },
   "muse_ember_effort_high_openrouter_11_2026": {
     "display_name": "Muse Ember (Thinking High)",
@@ -4873,6 +6301,132 @@
       "implementation_slug_prefix": "muse_ember_effort_medium",
       "legacy_slug_prefixes": [
         "muse_ember"
+      ],
+      "source_tag": "openrouter",
+      "params": {
+        "reasoning": {
+          "effort": "medium"
+        }
+      },
+      "request": {
+        "provider": "openrouter",
+        "params": {
+          "reasoning": {
+            "effort": "medium"
+          }
+        }
+      },
+      "normalized": {
+        "thinking_mode": "manual",
+        "reasoning_effort": "medium"
+      },
+      "param_summary": [
+        "Thinking: Manual",
+        "Effort: Medium"
+      ],
+      "configured_variant": false
+    }
+  },
+  "muse_glimmer_1_5_effort_high_openrouter_12_2026": {
+    "display_name": "Muse Glimmer 1.5 (Thinking High)",
+    "provider": "Meta",
+    "metadata": {
+      "variant_id": "auto::meta/muse-glimmer-1.5::effort_high",
+      "variant_key": "effort_high",
+      "provider": "Meta",
+      "family": "Meta",
+      "base_model_id": "meta/muse-glimmer-1.5",
+      "model_id": "meta/muse-glimmer-1.5",
+      "base_model_name": "Muse Glimmer 1.5",
+      "variant_label": "Thinking High",
+      "display_name": "Muse Glimmer 1.5 (Thinking High)",
+      "implementation_slug_prefix": "muse_glimmer_1_5_effort_high",
+      "legacy_slug_prefixes": [
+        "muse_glimmer_1_5"
+      ],
+      "source_tag": "openrouter",
+      "params": {
+        "reasoning": {
+          "effort": "high"
+        }
+      },
+      "request": {
+        "provider": "openrouter",
+        "params": {
+          "reasoning": {
+            "effort": "high"
+          }
+        }
+      },
+      "normalized": {
+        "thinking_mode": "manual",
+        "reasoning_effort": "high"
+      },
+      "param_summary": [
+        "Thinking: Manual",
+        "Effort: High"
+      ],
+      "configured_variant": false
+    }
+  },
+  "muse_glimmer_1_5_effort_low_openrouter_12_2026": {
+    "display_name": "Muse Glimmer 1.5 (Thinking Low)",
+    "provider": "Meta",
+    "metadata": {
+      "variant_id": "auto::meta/muse-glimmer-1.5::effort_low",
+      "variant_key": "effort_low",
+      "provider": "Meta",
+      "family": "Meta",
+      "base_model_id": "meta/muse-glimmer-1.5",
+      "model_id": "meta/muse-glimmer-1.5",
+      "base_model_name": "Muse Glimmer 1.5",
+      "variant_label": "Thinking Low",
+      "display_name": "Muse Glimmer 1.5 (Thinking Low)",
+      "implementation_slug_prefix": "muse_glimmer_1_5_effort_low",
+      "legacy_slug_prefixes": [
+        "muse_glimmer_1_5"
+      ],
+      "source_tag": "openrouter",
+      "params": {
+        "reasoning": {
+          "effort": "low"
+        }
+      },
+      "request": {
+        "provider": "openrouter",
+        "params": {
+          "reasoning": {
+            "effort": "low"
+          }
+        }
+      },
+      "normalized": {
+        "thinking_mode": "manual",
+        "reasoning_effort": "low"
+      },
+      "param_summary": [
+        "Thinking: Manual",
+        "Effort: Low"
+      ],
+      "configured_variant": false
+    }
+  },
+  "muse_glimmer_1_5_effort_medium_openrouter_12_2026": {
+    "display_name": "Muse Glimmer 1.5 (Thinking Medium)",
+    "provider": "Meta",
+    "metadata": {
+      "variant_id": "auto::meta/muse-glimmer-1.5::effort_medium",
+      "variant_key": "effort_medium",
+      "provider": "Meta",
+      "family": "Meta",
+      "base_model_id": "meta/muse-glimmer-1.5",
+      "model_id": "meta/muse-glimmer-1.5",
+      "base_model_name": "Muse Glimmer 1.5",
+      "variant_label": "Thinking Medium",
+      "display_name": "Muse Glimmer 1.5 (Thinking Medium)",
+      "implementation_slug_prefix": "muse_glimmer_1_5_effort_medium",
+      "legacy_slug_prefixes": [
+        "muse_glimmer_1_5"
       ],
       "source_tag": "openrouter",
       "params": {
@@ -6509,6 +8063,384 @@
       "configured_variant": false
     }
   },
+  "openai_6_1_terra_effort_high_openrouter_12_2026": {
+    "display_name": "GPT-6.1 Terra (Thinking High)",
+    "provider": "OpenAI",
+    "metadata": {
+      "variant_id": "auto::openai/gpt-6.1-terra::effort_high",
+      "variant_key": "effort_high",
+      "provider": "OpenAI",
+      "family": "OpenAI",
+      "base_model_id": "openai/gpt-6.1-terra",
+      "model_id": "openai/gpt-6.1-terra",
+      "base_model_name": "GPT-6.1 Terra",
+      "variant_label": "Thinking High",
+      "display_name": "GPT-6.1 Terra (Thinking High)",
+      "implementation_slug_prefix": "openai_6_1_terra_effort_high",
+      "legacy_slug_prefixes": [
+        "openai_6_1_terra"
+      ],
+      "source_tag": "openrouter",
+      "params": {
+        "reasoning": {
+          "effort": "high"
+        }
+      },
+      "request": {
+        "provider": "openrouter",
+        "params": {
+          "reasoning": {
+            "effort": "high"
+          }
+        }
+      },
+      "normalized": {
+        "thinking_mode": "manual",
+        "reasoning_effort": "high"
+      },
+      "param_summary": [
+        "Thinking: Manual",
+        "Effort: High"
+      ],
+      "configured_variant": false
+    }
+  },
+  "openai_6_1_terra_effort_low_openrouter_12_2026": {
+    "display_name": "GPT-6.1 Terra (Thinking Low)",
+    "provider": "OpenAI",
+    "metadata": {
+      "variant_id": "auto::openai/gpt-6.1-terra::effort_low",
+      "variant_key": "effort_low",
+      "provider": "OpenAI",
+      "family": "OpenAI",
+      "base_model_id": "openai/gpt-6.1-terra",
+      "model_id": "openai/gpt-6.1-terra",
+      "base_model_name": "GPT-6.1 Terra",
+      "variant_label": "Thinking Low",
+      "display_name": "GPT-6.1 Terra (Thinking Low)",
+      "implementation_slug_prefix": "openai_6_1_terra_effort_low",
+      "legacy_slug_prefixes": [
+        "openai_6_1_terra"
+      ],
+      "source_tag": "openrouter",
+      "params": {
+        "reasoning": {
+          "effort": "low"
+        }
+      },
+      "request": {
+        "provider": "openrouter",
+        "params": {
+          "reasoning": {
+            "effort": "low"
+          }
+        }
+      },
+      "normalized": {
+        "thinking_mode": "manual",
+        "reasoning_effort": "low"
+      },
+      "param_summary": [
+        "Thinking: Manual",
+        "Effort: Low"
+      ],
+      "configured_variant": false
+    }
+  },
+  "openai_6_1_terra_effort_medium_openrouter_12_2026": {
+    "display_name": "GPT-6.1 Terra (Thinking Medium)",
+    "provider": "OpenAI",
+    "metadata": {
+      "variant_id": "auto::openai/gpt-6.1-terra::effort_medium",
+      "variant_key": "effort_medium",
+      "provider": "OpenAI",
+      "family": "OpenAI",
+      "base_model_id": "openai/gpt-6.1-terra",
+      "model_id": "openai/gpt-6.1-terra",
+      "base_model_name": "GPT-6.1 Terra",
+      "variant_label": "Thinking Medium",
+      "display_name": "GPT-6.1 Terra (Thinking Medium)",
+      "implementation_slug_prefix": "openai_6_1_terra_effort_medium",
+      "legacy_slug_prefixes": [
+        "openai_6_1_terra"
+      ],
+      "source_tag": "openrouter",
+      "params": {
+        "reasoning": {
+          "effort": "medium"
+        }
+      },
+      "request": {
+        "provider": "openrouter",
+        "params": {
+          "reasoning": {
+            "effort": "medium"
+          }
+        }
+      },
+      "normalized": {
+        "thinking_mode": "manual",
+        "reasoning_effort": "medium"
+      },
+      "param_summary": [
+        "Thinking: Manual",
+        "Effort: Medium"
+      ],
+      "configured_variant": false
+    }
+  },
+  "openai_6_2_sol_effort_high_openrouter_12_2026": {
+    "display_name": "GPT-6.2 Sol (Thinking High)",
+    "provider": "OpenAI",
+    "metadata": {
+      "variant_id": "auto::openai/gpt-6.2-sol::effort_high",
+      "variant_key": "effort_high",
+      "provider": "OpenAI",
+      "family": "OpenAI",
+      "base_model_id": "openai/gpt-6.2-sol",
+      "model_id": "openai/gpt-6.2-sol",
+      "base_model_name": "GPT-6.2 Sol",
+      "variant_label": "Thinking High",
+      "display_name": "GPT-6.2 Sol (Thinking High)",
+      "implementation_slug_prefix": "openai_6_2_sol_effort_high",
+      "legacy_slug_prefixes": [
+        "openai_6_2_sol"
+      ],
+      "source_tag": "openrouter",
+      "params": {
+        "reasoning": {
+          "effort": "high"
+        }
+      },
+      "request": {
+        "provider": "openrouter",
+        "params": {
+          "reasoning": {
+            "effort": "high"
+          }
+        }
+      },
+      "normalized": {
+        "thinking_mode": "manual",
+        "reasoning_effort": "high"
+      },
+      "param_summary": [
+        "Thinking: Manual",
+        "Effort: High"
+      ],
+      "configured_variant": false
+    }
+  },
+  "openai_6_2_sol_effort_low_openrouter_12_2026": {
+    "display_name": "GPT-6.2 Sol (Thinking Low)",
+    "provider": "OpenAI",
+    "metadata": {
+      "variant_id": "auto::openai/gpt-6.2-sol::effort_low",
+      "variant_key": "effort_low",
+      "provider": "OpenAI",
+      "family": "OpenAI",
+      "base_model_id": "openai/gpt-6.2-sol",
+      "model_id": "openai/gpt-6.2-sol",
+      "base_model_name": "GPT-6.2 Sol",
+      "variant_label": "Thinking Low",
+      "display_name": "GPT-6.2 Sol (Thinking Low)",
+      "implementation_slug_prefix": "openai_6_2_sol_effort_low",
+      "legacy_slug_prefixes": [
+        "openai_6_2_sol"
+      ],
+      "source_tag": "openrouter",
+      "params": {
+        "reasoning": {
+          "effort": "low"
+        }
+      },
+      "request": {
+        "provider": "openrouter",
+        "params": {
+          "reasoning": {
+            "effort": "low"
+          }
+        }
+      },
+      "normalized": {
+        "thinking_mode": "manual",
+        "reasoning_effort": "low"
+      },
+      "param_summary": [
+        "Thinking: Manual",
+        "Effort: Low"
+      ],
+      "configured_variant": false
+    }
+  },
+  "openai_6_2_sol_effort_medium_openrouter_12_2026": {
+    "display_name": "GPT-6.2 Sol (Thinking Medium)",
+    "provider": "OpenAI",
+    "metadata": {
+      "variant_id": "auto::openai/gpt-6.2-sol::effort_medium",
+      "variant_key": "effort_medium",
+      "provider": "OpenAI",
+      "family": "OpenAI",
+      "base_model_id": "openai/gpt-6.2-sol",
+      "model_id": "openai/gpt-6.2-sol",
+      "base_model_name": "GPT-6.2 Sol",
+      "variant_label": "Thinking Medium",
+      "display_name": "GPT-6.2 Sol (Thinking Medium)",
+      "implementation_slug_prefix": "openai_6_2_sol_effort_medium",
+      "legacy_slug_prefixes": [
+        "openai_6_2_sol"
+      ],
+      "source_tag": "openrouter",
+      "params": {
+        "reasoning": {
+          "effort": "medium"
+        }
+      },
+      "request": {
+        "provider": "openrouter",
+        "params": {
+          "reasoning": {
+            "effort": "medium"
+          }
+        }
+      },
+      "normalized": {
+        "thinking_mode": "manual",
+        "reasoning_effort": "medium"
+      },
+      "param_summary": [
+        "Thinking: Manual",
+        "Effort: Medium"
+      ],
+      "configured_variant": false
+    }
+  },
+  "openai_6_3_astra_effort_high_openrouter_12_2026": {
+    "display_name": "GPT-6.3 Astra (Thinking High)",
+    "provider": "OpenAI",
+    "metadata": {
+      "variant_id": "auto::openai/gpt-6.3-astra::effort_high",
+      "variant_key": "effort_high",
+      "provider": "OpenAI",
+      "family": "OpenAI",
+      "base_model_id": "openai/gpt-6.3-astra",
+      "model_id": "openai/gpt-6.3-astra",
+      "base_model_name": "GPT-6.3 Astra",
+      "variant_label": "Thinking High",
+      "display_name": "GPT-6.3 Astra (Thinking High)",
+      "implementation_slug_prefix": "openai_6_3_astra_effort_high",
+      "legacy_slug_prefixes": [
+        "openai_6_3_astra"
+      ],
+      "source_tag": "openrouter",
+      "params": {
+        "reasoning": {
+          "effort": "high"
+        }
+      },
+      "request": {
+        "provider": "openrouter",
+        "params": {
+          "reasoning": {
+            "effort": "high"
+          }
+        }
+      },
+      "normalized": {
+        "thinking_mode": "manual",
+        "reasoning_effort": "high"
+      },
+      "param_summary": [
+        "Thinking: Manual",
+        "Effort: High"
+      ],
+      "configured_variant": false
+    }
+  },
+  "openai_6_3_astra_effort_low_openrouter_12_2026": {
+    "display_name": "GPT-6.3 Astra (Thinking Low)",
+    "provider": "OpenAI",
+    "metadata": {
+      "variant_id": "auto::openai/gpt-6.3-astra::effort_low",
+      "variant_key": "effort_low",
+      "provider": "OpenAI",
+      "family": "OpenAI",
+      "base_model_id": "openai/gpt-6.3-astra",
+      "model_id": "openai/gpt-6.3-astra",
+      "base_model_name": "GPT-6.3 Astra",
+      "variant_label": "Thinking Low",
+      "display_name": "GPT-6.3 Astra (Thinking Low)",
+      "implementation_slug_prefix": "openai_6_3_astra_effort_low",
+      "legacy_slug_prefixes": [
+        "openai_6_3_astra"
+      ],
+      "source_tag": "openrouter",
+      "params": {
+        "reasoning": {
+          "effort": "low"
+        }
+      },
+      "request": {
+        "provider": "openrouter",
+        "params": {
+          "reasoning": {
+            "effort": "low"
+          }
+        }
+      },
+      "normalized": {
+        "thinking_mode": "manual",
+        "reasoning_effort": "low"
+      },
+      "param_summary": [
+        "Thinking: Manual",
+        "Effort: Low"
+      ],
+      "configured_variant": false
+    }
+  },
+  "openai_6_3_astra_effort_medium_openrouter_12_2026": {
+    "display_name": "GPT-6.3 Astra (Thinking Medium)",
+    "provider": "OpenAI",
+    "metadata": {
+      "variant_id": "auto::openai/gpt-6.3-astra::effort_medium",
+      "variant_key": "effort_medium",
+      "provider": "OpenAI",
+      "family": "OpenAI",
+      "base_model_id": "openai/gpt-6.3-astra",
+      "model_id": "openai/gpt-6.3-astra",
+      "base_model_name": "GPT-6.3 Astra",
+      "variant_label": "Thinking Medium",
+      "display_name": "GPT-6.3 Astra (Thinking Medium)",
+      "implementation_slug_prefix": "openai_6_3_astra_effort_medium",
+      "legacy_slug_prefixes": [
+        "openai_6_3_astra"
+      ],
+      "source_tag": "openrouter",
+      "params": {
+        "reasoning": {
+          "effort": "medium"
+        }
+      },
+      "request": {
+        "provider": "openrouter",
+        "params": {
+          "reasoning": {
+            "effort": "medium"
+          }
+        }
+      },
+      "normalized": {
+        "thinking_mode": "manual",
+        "reasoning_effort": "medium"
+      },
+      "param_summary": [
+        "Thinking: Manual",
+        "Effort: Medium"
+      ],
+      "configured_variant": false
+    }
+  },
   "openai_6_astra_effort_high_openrouter_09_2026": {
     "display_name": "GPT-6 Astra (Thinking High)",
     "provider": "OpenAI",
@@ -7718,6 +9650,174 @@
   "qwen3_max_openrouter_10_2025": {
     "display_name": "Qwen3 Max",
     "provider": "Qwen"
+  },
+  "qwen4_35b_a3b_effort_high_openrouter_12_2026": {
+    "display_name": "Qwen4 35B A3B (Thinking High)",
+    "provider": "Qwen",
+    "metadata": {
+      "variant_id": "auto::qwen/qwen4-35b-a3b::effort_high",
+      "variant_key": "effort_high",
+      "provider": "Qwen",
+      "family": "Qwen",
+      "base_model_id": "qwen/qwen4-35b-a3b",
+      "model_id": "qwen/qwen4-35b-a3b",
+      "base_model_name": "Qwen4 35B A3B",
+      "variant_label": "Thinking High",
+      "display_name": "Qwen4 35B A3B (Thinking High)",
+      "implementation_slug_prefix": "qwen4_35b_a3b_effort_high",
+      "legacy_slug_prefixes": [
+        "qwen4_35b_a3b"
+      ],
+      "source_tag": "openrouter",
+      "params": {
+        "reasoning": {
+          "effort": "high"
+        }
+      },
+      "request": {
+        "provider": "openrouter",
+        "params": {
+          "reasoning": {
+            "effort": "high"
+          }
+        }
+      },
+      "normalized": {
+        "thinking_mode": "manual",
+        "reasoning_effort": "high"
+      },
+      "param_summary": [
+        "Thinking: Manual",
+        "Effort: High"
+      ],
+      "configured_variant": false
+    }
+  },
+  "qwen4_35b_a3b_effort_low_openrouter_12_2026": {
+    "display_name": "Qwen4 35B A3B (Thinking Low)",
+    "provider": "Qwen",
+    "metadata": {
+      "variant_id": "auto::qwen/qwen4-35b-a3b::effort_low",
+      "variant_key": "effort_low",
+      "provider": "Qwen",
+      "family": "Qwen",
+      "base_model_id": "qwen/qwen4-35b-a3b",
+      "model_id": "qwen/qwen4-35b-a3b",
+      "base_model_name": "Qwen4 35B A3B",
+      "variant_label": "Thinking Low",
+      "display_name": "Qwen4 35B A3B (Thinking Low)",
+      "implementation_slug_prefix": "qwen4_35b_a3b_effort_low",
+      "legacy_slug_prefixes": [
+        "qwen4_35b_a3b"
+      ],
+      "source_tag": "openrouter",
+      "params": {
+        "reasoning": {
+          "effort": "low"
+        }
+      },
+      "request": {
+        "provider": "openrouter",
+        "params": {
+          "reasoning": {
+            "effort": "low"
+          }
+        }
+      },
+      "normalized": {
+        "thinking_mode": "manual",
+        "reasoning_effort": "low"
+      },
+      "param_summary": [
+        "Thinking: Manual",
+        "Effort: Low"
+      ],
+      "configured_variant": false
+    }
+  },
+  "qwen4_max_effort_high_openrouter_12_2026": {
+    "display_name": "Qwen4 Max (Thinking High)",
+    "provider": "Qwen",
+    "metadata": {
+      "variant_id": "auto::qwen/qwen4-max::effort_high",
+      "variant_key": "effort_high",
+      "provider": "Qwen",
+      "family": "Qwen",
+      "base_model_id": "qwen/qwen4-max",
+      "model_id": "qwen/qwen4-max",
+      "base_model_name": "Qwen4 Max",
+      "variant_label": "Thinking High",
+      "display_name": "Qwen4 Max (Thinking High)",
+      "implementation_slug_prefix": "qwen4_max_effort_high",
+      "legacy_slug_prefixes": [
+        "qwen4_max"
+      ],
+      "source_tag": "openrouter",
+      "params": {
+        "reasoning": {
+          "effort": "high"
+        }
+      },
+      "request": {
+        "provider": "openrouter",
+        "params": {
+          "reasoning": {
+            "effort": "high"
+          }
+        }
+      },
+      "normalized": {
+        "thinking_mode": "manual",
+        "reasoning_effort": "high"
+      },
+      "param_summary": [
+        "Thinking: Manual",
+        "Effort: High"
+      ],
+      "configured_variant": false
+    }
+  },
+  "qwen4_max_effort_low_openrouter_12_2026": {
+    "display_name": "Qwen4 Max (Thinking Low)",
+    "provider": "Qwen",
+    "metadata": {
+      "variant_id": "auto::qwen/qwen4-max::effort_low",
+      "variant_key": "effort_low",
+      "provider": "Qwen",
+      "family": "Qwen",
+      "base_model_id": "qwen/qwen4-max",
+      "model_id": "qwen/qwen4-max",
+      "base_model_name": "Qwen4 Max",
+      "variant_label": "Thinking Low",
+      "display_name": "Qwen4 Max (Thinking Low)",
+      "implementation_slug_prefix": "qwen4_max_effort_low",
+      "legacy_slug_prefixes": [
+        "qwen4_max"
+      ],
+      "source_tag": "openrouter",
+      "params": {
+        "reasoning": {
+          "effort": "low"
+        }
+      },
+      "request": {
+        "provider": "openrouter",
+        "params": {
+          "reasoning": {
+            "effort": "low"
+          }
+        }
+      },
+      "normalized": {
+        "thinking_mode": "manual",
+        "reasoning_effort": "low"
+      },
+      "param_summary": [
+        "Thinking: Manual",
+        "Effort: Low"
+      ],
+      "configured_variant": false
+    }
   },
   "qwen_2_5_max_02_2025": {
     "display_name": "Qwen 2.5 Max",

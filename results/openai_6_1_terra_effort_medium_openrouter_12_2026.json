@@ -1,0 +1,193 @@
+{
+  "implementation": "openai_6_1_terra_effort_medium_openrouter_12_2026",
+  "implementation_metadata": {
+    "variant_id": "auto::openai/gpt-6.1-terra::effort_medium",
+    "variant_key": "effort_medium",
+    "provider": "OpenAI",
+    "family": "OpenAI",
+    "base_model_id": "openai/gpt-6.1-terra",
+    "model_id": "openai/gpt-6.1-terra",
+    "base_model_name": "GPT-6.1 Terra",
+    "variant_label": "Thinking Medium",
+    "display_name": "GPT-6.1 Terra (Thinking Medium)",
+    "implementation_slug_prefix": "openai_6_1_terra_effort_medium",
+    "legacy_slug_prefixes": [
+      "openai_6_1_terra"
+    ],
+    "source_tag": "openrouter",
+    "params": {
+      "reasoning": {
+        "effort": "medium"
+      }
+    },
+    "request": {
+      "provider": "openrouter",
+      "params": {
+        "reasoning": {
+          "effort": "medium"
+        }
+      }
+    },
+    "normalized": {
+      "thinking_mode": "manual",
+      "reasoning_effort": "medium"
+    },
+    "param_summary": [
+      "Thinking: Manual",
+      "Effort: Medium"
+    ],
+    "configured_variant": false
+  },
+  "vending_machine": {
+    "results": [
+      {
+        "implementation": "openai_6_1_terra_effort_medium_openrouter_12_2026",
+        "timestamp": "2026-12-25T10:13:44+02:00",
+        "metrics": {
+          "rubocop_offenses": 6,
+          "tests_passed": 24,
+          "total_tests": 31,
+          "success_rate": 0.7741935483870968,
+          "primary_metric": 0.7741935483870968,
+          "success": true
+        }
+      }
+    ],
+    "generation_timing": {
+      "duration_seconds": 12.633,
+      "started_at": "2026-12-25T10:12:21+02:00",
+      "completed_at": "2026-12-25T10:12:34+02:00"
+    },
+    "aggregate": {
+      "run_count": 1,
+      "metrics": {
+        "rubocop_offenses": 6.0,
+        "tests_passed": 24.0,
+        "total_tests": 31.0,
+        "success_rate": 0.774194,
+        "primary_metric": 0.774194,
+        "success": 1.0
+      },
+      "rubocop_offenses": 6,
+      "score": 78.48,
+      "score_breakdown": {
+        "success_score": 77.42,
+        "quality_score": 88.0
+      }
+    }
+  },
+  "calendar": {
+    "results": [
+      {
+        "implementation": "openai_6_1_terra_effort_medium_openrouter_12_2026",
+        "timestamp": "2026-12-25T10:13:44+02:00",
+        "metrics": {
+          "rubocop_offenses": 6,
+          "tests_passed": 15,
+          "total_tests": 23,
+          "success_rate": 0.6521739130434783,
+          "primary_metric": 0.6521739130434783,
+          "success": true
+        }
+      }
+    ],
+    "generation_timing": {
+      "duration_seconds": 10.384,
+      "started_at": "2026-12-25T10:12:34+02:00",
+      "completed_at": "2026-12-25T10:12:44+02:00"
+    },
+    "aggregate": {
+      "run_count": 1,
+      "metrics": {
+        "rubocop_offenses": 6.0,
+        "tests_passed": 15.0,
+        "total_tests": 23.0,
+        "success_rate": 0.652174,
+        "primary_metric": 0.652174,
+        "success": 1.0
+      },
+      "rubocop_offenses": 6,
+      "score": 67.5,
+      "score_breakdown": {
+        "success_score": 65.22,
+        "quality_score": 88.0
+      }
+    }
+  },
+  "parking_garage": {
+    "results": [
+      {
+        "implementation": "openai_6_1_terra_effort_medium_openrouter_12_2026",
+        "timestamp": "2026-12-25T10:13:44+02:00",
+        "metrics": {
+          "rubocop_offenses": 1,
+          "tests_passed": 28,
+          "total_tests": 39,
+          "success_rate": 0.717948717948718,
+          "primary_metric": 0.717948717948718,
+          "success": true
+        }
+      }
+    ],
+    "generation_timing": {
+      "duration_seconds": 31.204,
+      "started_at": "2026-12-25T10:12:44+02:00",
+      "completed_at": "2026-12-25T10:13:15+02:00"
+    },
+    "aggregate": {
+      "run_count": 1,
+      "metrics": {
+        "rubocop_offenses": 1.0,
+        "tests_passed": 28.0,
+        "total_tests": 39.0,
+        "success_rate": 0.717949,
+        "primary_metric": 0.717949,
+        "success": 1.0
+      },
+      "rubocop_offenses": 1,
+      "score": 74.41,
+      "score_breakdown": {
+        "success_score": 71.79,
+        "quality_score": 98.0
+      }
+    }
+  },
+  "school_library": {
+    "results": [
+      {
+        "implementation": "openai_6_1_terra_effort_medium_openrouter_12_2026",
+        "timestamp": "2026-12-25T10:13:44+02:00",
+        "metrics": {
+          "rubocop_offenses": 6,
+          "tests_passed": 21,
+          "total_tests": 28,
+          "success_rate": 0.75,
+          "primary_metric": 0.75,
+          "success": true
+        }
+      }
+    ],
+    "generation_timing": {
+      "duration_seconds": 28.857,
+      "started_at": "2026-12-25T10:13:15+02:00",
+      "completed_at": "2026-12-25T10:13:44+02:00"
+    },
+    "aggregate": {
+      "run_count": 1,
+      "metrics": {
+        "rubocop_offenses": 6.0,
+        "tests_passed": 21.0,
+        "total_tests": 28.0,
+        "success_rate": 0.75,
+        "primary_metric": 0.75,
+        "success": 1.0
+      },
+      "rubocop_offenses": 6,
+      "score": 76.3,
+      "score_breakdown": {
+        "success_score": 75.0,
+        "quality_score": 88.0
+      }
+    }
+  }
+}

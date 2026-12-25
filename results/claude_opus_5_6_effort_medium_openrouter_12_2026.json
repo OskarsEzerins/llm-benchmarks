@@ -1,0 +1,193 @@
+{
+  "implementation": "claude_opus_5_6_effort_medium_openrouter_12_2026",
+  "implementation_metadata": {
+    "variant_id": "auto::anthropic/claude-opus-5.6::effort_medium",
+    "variant_key": "effort_medium",
+    "provider": "Anthropic",
+    "family": "Claude",
+    "base_model_id": "anthropic/claude-opus-5.6",
+    "model_id": "anthropic/claude-opus-5.6",
+    "base_model_name": "Claude Opus 5.6",
+    "variant_label": "Thinking Medium",
+    "display_name": "Claude Opus 5.6 (Thinking Medium)",
+    "implementation_slug_prefix": "claude_opus_5_6_effort_medium",
+    "legacy_slug_prefixes": [
+      "claude_opus_5_6"
+    ],
+    "source_tag": "openrouter",
+    "params": {
+      "reasoning": {
+        "effort": "medium"
+      }
+    },
+    "request": {
+      "provider": "openrouter",
+      "params": {
+        "reasoning": {
+          "effort": "medium"
+        }
+      }
+    },
+    "normalized": {
+      "thinking_mode": "manual",
+      "reasoning_effort": "medium"
+    },
+    "param_summary": [
+      "Thinking: Manual",
+      "Effort: Medium"
+    ],
+    "configured_variant": false
+  },
+  "vending_machine": {
+    "results": [
+      {
+        "implementation": "claude_opus_5_6_effort_medium_openrouter_12_2026",
+        "timestamp": "2026-12-25T10:12:53+02:00",
+        "metrics": {
+          "rubocop_offenses": 7,
+          "tests_passed": 24,
+          "total_tests": 31,
+          "success_rate": 0.7741935483870968,
+          "primary_metric": 0.7741935483870968,
+          "success": true
+        }
+      }
+    ],
+    "generation_timing": {
+      "duration_seconds": 7.2,
+      "started_at": "2026-12-25T10:10:54+02:00",
+      "completed_at": "2026-12-25T10:11:01+02:00"
+    },
+    "aggregate": {
+      "run_count": 1,
+      "metrics": {
+        "rubocop_offenses": 7.0,
+        "tests_passed": 24.0,
+        "total_tests": 31.0,
+        "success_rate": 0.774194,
+        "primary_metric": 0.774194,
+        "success": 1.0
+      },
+      "rubocop_offenses": 7,
+      "score": 78.28,
+      "score_breakdown": {
+        "success_score": 77.42,
+        "quality_score": 86.0
+      }
+    }
+  },
+  "calendar": {
+    "results": [
+      {
+        "implementation": "claude_opus_5_6_effort_medium_openrouter_12_2026",
+        "timestamp": "2026-12-25T10:12:53+02:00",
+        "metrics": {
+          "rubocop_offenses": 9,
+          "tests_passed": 18,
+          "total_tests": 23,
+          "success_rate": 0.782608695652174,
+          "primary_metric": 0.782608695652174,
+          "success": true
+        }
+      }
+    ],
+    "generation_timing": {
+      "duration_seconds": 17.158,
+      "started_at": "2026-12-25T10:11:01+02:00",
+      "completed_at": "2026-12-25T10:11:18+02:00"
+    },
+    "aggregate": {
+      "run_count": 1,
+      "metrics": {
+        "rubocop_offenses": 9.0,
+        "tests_passed": 18.0,
+        "total_tests": 23.0,
+        "success_rate": 0.782609,
+        "primary_metric": 0.782609,
+        "success": 1.0
+      },
+      "rubocop_offenses": 9,
+      "score": 78.63,
+      "score_breakdown": {
+        "success_score": 78.26,
+        "quality_score": 82.0
+      }
+    }
+  },
+  "parking_garage": {
+    "results": [
+      {
+        "implementation": "claude_opus_5_6_effort_medium_openrouter_12_2026",
+        "timestamp": "2026-12-25T10:12:53+02:00",
+        "metrics": {
+          "rubocop_offenses": 27,
+          "tests_passed": 27,
+          "total_tests": 39,
+          "success_rate": 0.6923076923076923,
+          "primary_metric": 0.6923076923076923,
+          "success": true
+        }
+      }
+    ],
+    "generation_timing": {
+      "duration_seconds": 52.86,
+      "started_at": "2026-12-25T10:11:18+02:00",
+      "completed_at": "2026-12-25T10:12:11+02:00"
+    },
+    "aggregate": {
+      "run_count": 1,
+      "metrics": {
+        "rubocop_offenses": 27.0,
+        "tests_passed": 27.0,
+        "total_tests": 39.0,
+        "success_rate": 0.692308,
+        "primary_metric": 0.692308,
+        "success": 1.0
+      },
+      "rubocop_offenses": 27,
+      "score": 66.91,
+      "score_breakdown": {
+        "success_score": 69.23,
+        "quality_score": 46.0
+      }
+    }
+  },
+  "school_library": {
+    "results": [
+      {
+        "implementation": "claude_opus_5_6_effort_medium_openrouter_12_2026",
+        "timestamp": "2026-12-25T10:12:53+02:00",
+        "metrics": {
+          "rubocop_offenses": 3,
+          "tests_passed": 21,
+          "total_tests": 28,
+          "success_rate": 0.75,
+          "primary_metric": 0.75,
+          "success": true
+        }
+      }
+    ],
+    "generation_timing": {
+      "duration_seconds": 41.742,
+      "started_at": "2026-12-25T10:12:11+02:00",
+      "completed_at": "2026-12-25T10:12:53+02:00"
+    },
+    "aggregate": {
+      "run_count": 1,
+      "metrics": {
+        "rubocop_offenses": 3.0,
+        "tests_passed": 21.0,
+        "total_tests": 28.0,
+        "success_rate": 0.75,
+        "primary_metric": 0.75,
+        "success": 1.0
+      },
+      "rubocop_offenses": 3,
+      "score": 76.9,
+      "score_breakdown": {
+        "success_score": 75.0,
+        "quality_score": 94.0
+      }
+    }
+  }
+}
