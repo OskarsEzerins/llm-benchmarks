@@ -151,6 +151,9 @@ bin/main
 #    - 44+ models available
 #    - Automated prompt-to-implementation pipeline
 
+# Same without prompts, for scripts and AI agents (only new models and missing results by default)
+bin/bench help
+
 # See detailed results by category
 bin/show_all_results
 

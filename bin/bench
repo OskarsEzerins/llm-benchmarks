@@ -1,0 +1,8 @@
+#!/bin/sh
+# Non-interactive benchmark CLI. See `bin/bench help`.
+# Agent and CI shells often lack mise activation and a UTF-8 locale, so set both up here.
+cd "$(dirname "$0")/.." || exit 1
+PATH="${MISE_DATA_DIR:-$HOME/.local/share/mise}/shims:$PATH"
+RUBYOPT="-EUTF-8 $RUBYOPT"
+export PATH RUBYOPT
+exec ruby bench.rb "$@"

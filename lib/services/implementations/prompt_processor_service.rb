@@ -53,7 +53,7 @@ module Implementations
         added[benchmark_id] << implementation_entry(benchmark_id, saved_slug, implementation) if saved_slug
       end
     rescue StandardError => e
-      cleanup_failed_model(slug, target_benchmarks, added)
+      cleanup_failed_model(slug, added)
       puts "\nFailed to generate #{implementation['display_name']}: #{e.class}: #{e.message}"
       puts "Removed partial files for #{slug}; continuing with remaining models."
     end
@@ -147,30 +147,36 @@ module Implementations
       end
     end
 
-    def cleanup_failed_model(slug, target_benchmarks, added)
-      remove_generated_files(slug, target_benchmarks)
-      remove_result_file(slug)
-      remove_model_name_metadata(slug)
+    # Removes only what this run generated, keeping benchmarks the model completed in an earlier run.
+    def cleanup_failed_model(slug, added)
+      generated = added.select { |_, entries| entries.any? { |entry| entry[:name] == slug } }.keys
+      generated.each { |benchmark_id| FileUtils.rm_f("#{Config.implementations_dir(benchmark_id)}/#{slug}.rb") }
       remove_added_entries(slug, added)
-    end
 
-    def remove_generated_files(slug, target_benchmarks)
-      target_benchmarks.each do |benchmark_id|
-        FileUtils.rm_f("#{Config.implementations_dir(benchmark_id)}/#{slug}.rb")
+      if Config.benchmarks.any? { |id| File.exist?("#{Config.implementations_dir(id)}/#{slug}.rb") }
+        remove_benchmark_results(slug, generated)
+      else
+        FileUtils.rm_f(Config.implementation_results_file(slug))
+        remove_model_name_metadata(slug)
       end
     end
 
-    def remove_result_file(slug)
-      FileUtils.rm_f(Config.implementation_results_file(slug))
+    def remove_benchmark_results(slug, benchmark_ids)
+      file = Config.implementation_results_file(slug)
+      return unless File.exist?(file)
+
+      File.write(file, JSON.pretty_generate(JSON.parse(File.read(file)).except(*benchmark_ids)))
     end
 
     def remove_model_name_metadata(slug)
       return unless File.exist?(MODEL_NAMES_CONFIG)
 
-      config = JSON.parse(File.read(MODEL_NAMES_CONFIG))
-      return unless config.delete(slug)
+      CodeSaverService.with_model_names_lock do
+        config = JSON.parse(File.read(MODEL_NAMES_CONFIG))
+        next unless config.delete(slug)
 
-      File.write(MODEL_NAMES_CONFIG, JSON.pretty_generate(config.sort.to_h))
+        File.write(MODEL_NAMES_CONFIG, JSON.pretty_generate(config.sort.to_h))
+      end
     rescue JSON::ParserError => e
       puts "Warning: could not clean model_names.json for #{slug}: #{e.message}"
     end

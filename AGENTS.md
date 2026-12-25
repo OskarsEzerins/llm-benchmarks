@@ -40,8 +40,11 @@ Each benchmark consists of:
 ### Main Operations
 
 ```bash
-# Interactive main menu for running benchmarks or adding implementations
+# Interactive main menu for running benchmarks or adding implementations (needs a real terminal)
 bin/main
+
+# Non-interactive equivalent for agents and scripts, see "Adding and Running Benchmarks from Chat"
+bin/bench help
 
 # Install dependencies
 bundle install
@@ -95,11 +98,30 @@ New implementations are generated via the `ruby_llm` gem using OpenRouter API. E
 - Broken implementations are moved to `broken/` subdirectories
 - Slow implementations are moved to `slow/` subdirectories
 
+## Adding and Running Benchmarks from Chat
+
+Use `bin/bench`, never `bin/main`, when the user asks to add a model or run benchmarks in a chat.
+
+```bash
+bin/bench models [FILTER]                          # newest OpenRouter models not benchmarked yet, with prices
+bin/bench add claude-opus-5.6 hy4.1-flash --dry-run  # resolve names and show which variants are new
+bin/bench add claude-opus-5.6 hy4.1-flash            # generate and benchmark them
+bin/bench run                                      # benchmark implementations with no results yet
+bin/bench run SLUG --rerun                         # rerun one that already has results
+```
+
+- Defaults: `program_fixer` benchmarks only (`performance` is historic), only new variants and missing results, and low, medium and high effort (just the default variant for models without reasoning). Change these only when the user asks, with `--type`, `--effort`, `--again` or `--rerun`.
+- `add` spends OpenRouter credits. Do the `--dry-run` first. If the user named the models and the dry run resolves to exactly those, go ahead; otherwise ask.
+- Run the real `add` in the background: it makes one LLM call per variant per benchmark, one after another.
+- If `add` was interrupted, run the same `add` again, then `bin/bench run`. The first skips files already generated this month, the second benchmarks those that have no result.
+- A non-zero exit means something failed. Report the failed variants and benchmarks along with the summary table. Never edit a generated implementation to make it pass.
+- Commit only when asked: `implementations/`, `results/` and `config/model_names.json` together, as `chore: add <model>`.
+
 ## Adding a New Model
 
 To add a new model's implementations via PR:
 
-1. Run `bin/main` and choose to generate implementations for the desired model
+1. Run `bin/bench add <model>` (or `bin/main` for the interactive menu)
 2. This creates implementation files under `implementations/` and a results file at `results/{implementation}.json`
 3. Open a PR — since each model has its own result file, there are no merge conflicts with concurrent PRs
 

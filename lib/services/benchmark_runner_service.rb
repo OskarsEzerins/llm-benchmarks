@@ -26,28 +26,26 @@ class BenchmarkRunnerService
     end
   end
 
-  def initialize(benchmark_id, implementations)
+  # display_results: false skips printing the full rankings table, which lists every implementation.
+  def initialize(benchmark_id, implementations, display_results: true)
     @benchmark_id = benchmark_id
     @benchmark_type = BenchmarkTypes::BenchmarkTypeFactory.benchmark_type_for(benchmark_id)
     @implementations = implementations
+    @display_results = display_results
   end
 
+  # Returns { implementation_name => succeeded }.
   def run
     puts "\nRunning benchmarks in random order..."
-    @run_summary = { succeeded: 0, failed: 0 }
-    @implementations.shuffle.each do |implementation|
-      if run_implementation_iterations(implementation)
-        @run_summary[:succeeded] += 1
-      else
-        @run_summary[:failed] += 1
-      end
+    outcomes = @implementations.shuffle.to_h do |implementation|
+      [implementation[:name], run_implementation_iterations(implementation)]
     end
-    puts "\nBenchmark run complete: #{@run_summary[:succeeded]} succeeded, #{@run_summary[:failed]} failed."
+    succeeded = outcomes.values.count(true)
+    puts "\nBenchmark run complete: #{succeeded} succeeded, #{outcomes.size - succeeded} failed."
 
     # For program_fixer benchmarks, display results only once at the end
-    return unless @benchmark_type == :program_fixer
-
-    ResultsDisplayService.display(@benchmark_id)
+    ResultsDisplayService.display(@benchmark_id) if @display_results && @benchmark_type == :program_fixer
+    outcomes
   end
 
   private
@@ -175,7 +173,7 @@ class BenchmarkRunnerService
 
     # Only display results immediately for performance benchmarks
     # Program fixer benchmarks display once at the end
-    return unless @benchmark_type == :performance
+    return unless @display_results && @benchmark_type == :performance
 
     ResultsDisplayService.display(@benchmark_id)
   end

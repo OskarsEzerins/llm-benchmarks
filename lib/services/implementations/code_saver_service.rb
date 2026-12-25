@@ -8,6 +8,14 @@ module Implementations
   class CodeSaverService
     MODEL_NAMES_CONFIG = File.expand_path('../../../config/model_names.json', __dir__)
 
+    # Keeps parallel runs from overwriting each other's entries.
+    def self.with_model_names_lock(&)
+      File.open(MODEL_NAMES_CONFIG, File::RDWR | File::CREAT) do |file|
+        file.flock(File::LOCK_EX)
+        yield
+      end
+    end
+
     def initialize(selection)
       @metadata = if selection.is_a?(Hash)
                     selection
@@ -117,11 +125,13 @@ module Implementations
     end
 
     def update_model_names_config(slug)
-      config = load_model_names_config
-      return unless upsert_model_name_config(config, slug)
+      self.class.with_model_names_lock do
+        config = load_model_names_config
+        next unless upsert_model_name_config(config, slug)
 
-      write_model_names_config(config)
-      puts "Updated model_names.json: #{slug} => #{config[slug]}"
+        write_model_names_config(config)
+        puts "Updated model_names.json: #{slug}"
+      end
     rescue StandardError => e
       puts "Warning: could not update model_names.json: #{e.message}"
     end
